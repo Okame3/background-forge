@@ -1,0 +1,185 @@
+{
+  "id": "soundeffect_lab",
+  "name": "効果音ラボ",
+  "applies_to": [
+    "soundeffect_lab"
+  ],
+  "terms_urls": [
+    "https://soundeffect-lab.info/agreement/"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "enumerated_prohibitions",
+    "basis": "quotes:commercial・quotes:redistribution（無料で使えると書いた上で、禁止する事と、再配布に当たる例・当たらない例を並べる書き方）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store（落とした時点で規約に同意。保存を名指しした字は無い）"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "basis": "quotes:store（サイトの音に同じ規約）"
+  },
+  "redistribution": {
+    "value": "forbidden",
+    "basis": "quotes:redistribution"
+  },
+  "embedding_in_app": {
+    "value": "allowed",
+    "basis": "quotes:embedding_in_app（操作音として組み込むのは再配布でない。ただし、音を選んで作品に入れる道具が、初めから持つ素材として組み込むのは再配布＝quotes:embedding_in_app_forbidden）"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": true,
+    "basis": "quotes:youtube"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "quotes:content_id（使う側が Content ID に登録するのを禁じる字。申し立てが来るかどうかの字は無い）"
+  },
+  "credit": {
+    "value": "optional",
+    "basis": "quotes:credit（不要・任意）"
+  },
+  "credit_text": "決まった型の字は無い（任意）",
+  "credit_template": "効果音ラボ / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": false,
+    "basis": "quotes:ai_training"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "改変して使うのは可（quotes:redistribution_modified）。AI での加工を名指しした字は無い"
+  },
+  "automated_access": {
+    "api": false,
+    "hotlink": "forbidden",
+    "basis": "quotes:hotlink。自動で落とす事そのものの字は無い"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "使用例に YouTube・ニコニコ動画・ツクール・テレビなど"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:youtube・quotes:embedding_in_app（動画で使う・アプリの操作音に組み込む、を許す例）"
+    },
+    "combine": {
+      "state": "explicit_allow",
+      "basis": "quotes:youtube（効果音を使った動画の公開を許す例）"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "quotes:redistribution_modified（改変して使うのは問題ない）"
+    },
+    "transform": {
+      "state": "explicit_allow",
+      "basis": "quotes:redistribution_modified（改変して使うのは問題ない。改変した物の再配布は禁止）"
+    },
+    "ai_training": {
+      "state": "explicit_forbid",
+      "basis": "quotes:ai_training（AI の学習用データとしての利用は禁止）"
+    },
+    "redistribute_raw": {
+      "state": "explicit_forbid",
+      "basis": "quotes:redistribution・quotes:embedding_in_app_forbidden（再配布は禁止。音を選んで入れる道具の、初めから持つ素材にするのも再配布に当たる）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "音声ファイルを落とした時点で、規約に同意したとみなされる。",
+      "text": "ダウンロードした時点で、下記規約に同意したものとみなします",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "報告・リンク・クレジットは不要（任意）。",
+      "text": "使用にあたっての報告、リンク、クレジット表記不要（禁止ではなく任意）",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "commercial",
+      "summary": "個人・法人・公的機関を問わず、商用でも無料。",
+      "text": "個人、法人、公的機関問わず無料で使用可能（商用利用無料）",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "再配布は禁止。効果音が大事な役目を持つコンテンツも、再配布に当たる。",
+      "text": "再配布禁止※許可できる場合あり（企業様限定）。効果音が重要な役割を果たすコンテンツも再配布に該当（後述）。",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution_modified",
+      "summary": "変えて使うのは可。変えた物を配り直すのは禁止。",
+      "text": "効果音を改変して利用することは問題ないが、改変したものを再配布することは禁止",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app_forbidden",
+      "summary": "作成アプリの、初めから入っている効果音素材として組み込むのは、再配布に当たる。",
+      "text": "デフォルトの効果音素材として組み込む",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app",
+      "summary": "アプリの操作音として組み込むのは可（ファイルがむき出しでも）。",
+      "text": "例1）アプリに操作音として効果音を組み込む（音源ファイルむき出しでも可）",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "hotlink",
+      "summary": "効果音のファイルへの直リンクは禁止。",
+      "text": "効果音ファイルへの直リンク禁止",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "ai_training",
+      "summary": "AI の学習用のデータにする事は禁止。",
+      "text": "AI学習用のデータとして利用することは禁止",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "content_id",
+      "summary": "効果音を使った音楽を Content ID に登録する事は禁止。",
+      "text": "例1）効果音を使用した音楽を、YouTubeでContent ID登録することは禁止",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    },
+    {
+      "field": "youtube",
+      "summary": "効果音を使った動画の公開は可（広告の収入も可）。効果音だけを流す動画は再配布に当たる。",
+      "text": "例4）効果音を利用したYouTube動画を公開（広告収入を得ても可。ただし効果音のみを流す動画などは再配布に該当）",
+      "url": "https://soundeffect-lab.info/agreement/",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "content_id_risk",
+    "ai_edit_ok",
+    "automated_access（自動で落とす事）"
+  ],
+  "notes": [
+    "embedding_in_app_forbidden は「再配布に該当するケース」の列、embedding_in_app と youtube は「再配布でないケース」の列の字。",
+    "アダルト作品・公序良俗に反する作品への利用は禁止、の字もある。"
+  ]
+}

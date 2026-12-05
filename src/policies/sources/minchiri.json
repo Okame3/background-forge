@@ -1,0 +1,131 @@
+{
+  "id": "minchiri",
+  "name": "みんちりえ",
+  "applies_to": [
+    "minchiri"
+  ],
+  "terms_urls": [
+    "https://min-chi.material.jp/fm/bg_c/country_road/"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "enumerated_prohibitions",
+    "basis": "quotes:commercial・quotes:redistribution（使える場を広く並べ、遠慮してほしい事＝素材としての再配布・販売を名指しする書き方）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:commercial（作品に使える素材。保存を名指しした字は無い）"
+  },
+  "asset_license": {
+    "value": "per_asset",
+    "basis": "読んだのは素材のページ一枚だけ。ほかの素材も同じ字かは確かめていない"
+  },
+  "redistribution": {
+    "value": "forbidden",
+    "basis": "quotes:redistribution"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "quotes:commercial にゲーム・動画配信・オンラインセッションでの利用の字はある。素材を選んで渡す道具に入れる事が「素材としての再配布」に当たるかは字からは決まらない"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "収益化を名指しした字は無い（動画・動画配信で使える、商用 OK の字はある）"
+  },
+  "content_id_risk": {
+    "value": "not_applicable",
+    "basis": "絵の素材"
+  },
+  "credit": {
+    "value": "optional",
+    "basis": "quotes:credit"
+  },
+  "credit_text": "みんちりえ（ https://min-chi.material.jp/ ）",
+  "credit_template": "みんちりえ（ https://min-chi.material.jp/ ）",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "「素材を加工して作品に利用 OKです。」の字はある。AI を名指しした字は無い"
+  },
+  "automated_access": {
+    "api": false,
+    "basis": "自動で取る事・直リンクの字は、このページに無い"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:commercial（動画・ゲーム・配信などの制作で使える）"
+    },
+    "combine": {
+      "state": "explicit_allow",
+      "basis": "quotes:commercial（作品の制作に使う＝ほかの素材と合わせる事を含む）"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "素材を加工して作品に使ってよい、という字がページにある（AI を名指しした字は無い）"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "加工して使ってよい字はあるが、別の絵に作り変える事・AI での作り変えを名指しした字は無い"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "学習についての字は無い"
+    },
+    "redistribute_raw": {
+      "state": "explicit_forbid",
+      "basis": "quotes:redistribution（加工の有無に関わらず、素材としての再配布・販売は遠慮を、と書いてある）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "commercial",
+      "summary": "動画・ゲーム・配信などの制作に使えるフリー素材。個人・法人を問わず無料。",
+      "text": "個人・法人問わず無料です。",
+      "url": "https://min-chi.material.jp/fm/bg_c/country_road/",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "クレジットは不要（書いてもらえると嬉しい、という書き方）。",
+      "text": "クレジット表記 不要ですが",
+      "url": "https://min-chi.material.jp/fm/bg_c/country_road/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "素材としての再配布・販売は、加工の有無に関わらず不可。",
+      "text": "素材としての再配布・販売 加工の有無に関わらずご遠慮ください。",
+      "url": "https://min-chi.material.jp/fm/bg_c/country_road/",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "embedding_in_app",
+    "youtube_monetize_ok",
+    "ai_training_ok",
+    "ai_edit_ok",
+    "automated_access",
+    "ほかの素材のページも同じ字かどうか（この一枚＝田舎道のページだけ読んだ）"
+  ],
+  "notes": [
+    "元のページは「項目の名前／答え」が別の行。引用では一つの行につないだ（語は変えていない）。",
+    "「利用報告 不要です。」「年齢制限付きの作品に利用 OKです。」の字もある。"
+  ]
+}

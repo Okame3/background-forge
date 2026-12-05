@@ -1,0 +1,125 @@
+{
+  "id": "bootstrap_icons",
+  "name": "Bootstrap Icons",
+  "applies_to": [
+    "bootstrap_icons"
+  ],
+  "terms_urls": [
+    "https://raw.githubusercontent.com/twbs/icons/main/LICENSE",
+    "https://github.com/twbs/icons/blob/main/LICENSE"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "standard_license",
+    "basis": "quotes:store（MIT License）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store（MIT）"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "license": "MIT",
+    "basis": "quotes:store（全部のアイコンに同じ MIT ライセンス）"
+  },
+  "redistribution": {
+    "value": "allowed_with_license_notice",
+    "basis": "quotes:notice。※頼まれた三択に無い値"
+  },
+  "embedding_in_app": {
+    "value": "allowed_with_license_notice",
+    "basis": "quotes:notice"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:store（sell copies）"
+  },
+  "youtube_monetize_ok": {
+    "value": "not_applicable",
+    "basis": "アイコン"
+  },
+  "content_id_risk": {
+    "value": "not_applicable",
+    "basis": "アイコン"
+  },
+  "credit": {
+    "value": "required",
+    "basis": "ライセンスの字（著作権表示＋許しの字）を写しに付ける。画面に名前を出す決まりではない"
+  },
+  "provider_notice": {
+    "value": "none",
+    "basis": "提供元（API）としての表示の求めは無い。許諾文を付ける事は、ライセンスの条件（credit）"
+  },
+  "credit_text": "Copyright (c) 2019-2024 The Bootstrap Authors ＋ MIT の本文",
+  "credit_template": "Icons by The Bootstrap Authors / MIT License ({license_url})",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "名指しの字は無い（without restriction）"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "名指しの字は無い（modify 可）"
+  },
+  "automated_access": {
+    "api": false,
+    "basis": "npm／GitHub で配られている物。自動で取る事を縛る字はライセンスに無い"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（制限なく使える）"
+    },
+    "combine": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（ほかと合わせる事を許す字）"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（改変を許す字）"
+    },
+    "transform": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（改変を許す字）"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（MIT）"
+    },
+    "redistribute_raw": {
+      "state": "explicit_allow",
+      "basis": "quotes:store・quotes:notice（配ってよい。著作権の表示と許しの字を付ける事が条件）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "MIT ライセンス。使う・写す・変える・配る・売る事を、条件つきで広く許す。",
+      "text": "to deal in the Software without restriction",
+      "url": "https://raw.githubusercontent.com/twbs/icons/main/LICENSE",
+      "how": "direct"
+    },
+    {
+      "field": "notice",
+      "summary": "写しを配る時は、著作権の表示と許諾の文を付ける。",
+      "text": "shall be included in all copies or substantial portions of the Software",
+      "url": "https://raw.githubusercontent.com/twbs/icons/main/LICENSE",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "ai_training_ok",
+    "ai_edit_ok"
+  ],
+  "notes": [
+    "GitHub の main の LICENSE を読んだ。元の字は行で折られているので、一文につないだ。"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "port": 7810,
+  "mode": "personal",
+  "autoApprove": true,
+  "readyWidth": 1920,
+  "readyHeight": 1080,
+  "thumbWidth": 320,
+  "thumbHeight": 180,
+  "appName": "background-forge",
+  "_note": "mode:personal(個人利用)=採用した時点でapproved（手元の作業に使える印）。出典は常に記録。人物/ロゴ/透かしは記録するが止めない。配布物を作る時だけ mode:curated + autoApprove:false にして人間承認ゲートを効かせる。approved は公開してよい印ではない＝書き出しは、公開先（destination）ごとに、別の門が見る。",
+  "_note_policy": "決まりの札（src/policies/sources/）の store が unknown の取り込み元からは、見込みでは保存しない（素材のライセンスを確かめた記録＝confirm が要る。設定でまとめて通す口は無い）。appName はクレジットのリンクに付ける名前（Unsplash の utm_source など）。自分のアプリの名前に変える。"
+}

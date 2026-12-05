@@ -1,0 +1,238 @@
+{
+  "id": "pixabay",
+  "name": "Pixabay（画像・動画）",
+  "applies_to": [
+    "pixabay",
+    "pixabay_video"
+  ],
+  "terms_urls": [
+    "https://pixabay.com/service/license-summary/",
+    "https://pixabay.com/service/terms/",
+    "https://pixabay.com/api/docs/"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "enumerated_prohibitions",
+    "basis": "quotes:commercial（広く許した上で、禁止する使い方＝Prohibited Uses を並べる型）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store（API の説明が、使うなら自分のサーバへ落とせと書いている）"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "basis": "quotes:commercial（素材に同じ Content License）"
+  },
+  "redistribution": {
+    "value": "forbidden_standalone",
+    "basis": "quotes:redistribution（そのままの形＝Standalone での配布・販売が禁止。新しい作品に組み込めば Standalone ではない＝quotes:embedding_in_app。切る・色や大きさを変えるだけで「新しい作品」になるとは読まない）"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "quotes:embedding_in_app（組み合わせて新しい作品にすれば Standalone ではない。素材を渡す道具についての名指しの字は無い）"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "YouTube・収益化の字は読んだページに無い"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "Content ID の字は規約に無い（WebFetch の答え「not on page」・自分でも素の字では確かめられず）。音楽は今回の札の外"
+  },
+  "credit": {
+    "value": "optional",
+    "basis": "quotes:credit（素材のライセンスの上では、作者の表示は任意。API を使う時の提供元の表示は、別の欄＝provider_notice）"
+  },
+  "provider_notice": {
+    "value": "required",
+    "text": "Images / Videos from Pixabay（検索結果を見せる時に、出どころを示す）",
+    "basis": "quotes:credit_api（API を使う時の、提供元の表示。作者の表示＝credit とは別）"
+  },
+  "credit_text": "by [Contributor] via Pixabay",
+  "credit_template": "by {author} via Pixabay / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "quotes:ai_training（機械学習のための自動の収集は禁止。人が別の方法で手に入れた素材を学習に使う事そのものの字は無い）"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "改変可の字はあるが、AI での加工を名指しした字は無い"
+  },
+  "automated_access": {
+    "api": true,
+    "key_required": true,
+    "rate_limit": "unknown（数は応答ヘッダで知らせる、とだけ）",
+    "cache": "requests must be cached for 24 hours",
+    "scraping": "forbidden",
+    "mass_download": "forbidden",
+    "hotlink": "forbidden（画像の恒久的な直リンク）・動画は直接の埋め込み可",
+    "basis": "quotes:automated_access, quotes:hotlink, quotes:ai_training",
+    "agent_use": "not_stated",
+    "agent_basis": "quotes:automated_access（API は人の要求のための物・自動の問い合わせを大量に送らない、の字がある。大量でない自動の問い合わせの可否は、字からは決まらない）"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:commercial（落として使う事を広く許す字）"
+    },
+    "combine": {
+      "state": "explicit_allow",
+      "basis": "quotes:embedding_in_app（ほかの素材や編集と合わせて新しい作品にするのは、そのままの配布に当たらない）"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "quotes:commercial（改変を許す字）",
+      "caution": "切る・色や大きさを変えただけの物は、「新しい作品」にならない場合があります。素材として配る事はできません（公開先が standalone なら、禁止）。"
+    },
+    "transform": {
+      "state": "explicit_allow",
+      "basis": "quotes:commercial（改変を許す字。AI での加工を名指しした字は無い）",
+      "caution": "改変を許す字は、通常の改変の話です。生成 AI での加工・外の AI サービスへ素材を送る事まで許されたとは読みません（method を渡してください）。変えた物でも、素材として配る事はできません。"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "quotes:ai_training（機械学習のための自動の収集は禁止。取得の方法で分かれる）",
+      "caution": "取得の方法で答えが分かれます（acquisition を渡してください）。",
+      "by_acquisition": {
+        "api": {
+          "state": "explicit_forbid",
+          "basis": "quotes:ai_training（機械学習の目的で、プログラムで自動で集める事は禁止）",
+          "reason": "提供元の決まりは、機械学習の目的で、API やサイトから自動で集める事を禁じています。"
+        },
+        "agent": {
+          "state": "explicit_forbid",
+          "basis": "quotes:ai_training（機械学習の目的で、プログラムやロボットで自動で集める事は禁止）",
+          "reason": "提供元の決まりは、機械学習の目的で、API やサイトから自動で集める事を禁じています。"
+        },
+        "manual": {
+          "state": "not_mentioned",
+          "basis": "quotes:ai_training（人が別の方法で手に入れた素材を学習に使う事そのものの字は無い）",
+          "caution": "学習そのものは書かれていません。同じ字から、一律には決められません。人が確かめます。"
+        }
+      }
+    },
+    "redistribute_raw": {
+      "state": "explicit_forbid",
+      "basis": "quotes:redistribution（そのままの形での配布・販売は禁止）",
+      "reason": "提供元の決まりは、素材を、そのままの形（Standalone）で売る・配る事を禁じています。素材集に入れる・素材として公開する事はできません。作品に組み込んで公開する事は、別の用途です。"
+    }
+  },
+  "other_prohibitions": [
+    {
+      "id": "competing_service",
+      "summary": "素材を使って・集めて、似た・競合するサービスを作る事は、用途に関係なく禁止。",
+      "basis": "quotes:embedding_in_app"
+    }
+  ],
+  "api": {
+    "search_cache_hours": 24,
+    "note": "quotes:automated_access（API の説明が、検索の結果を 24 時間キャッシュすることを求めている）"
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "画像を使うなら、先に自分のサーバーへ落とす。動画は直に埋めてもよいが、保存を勧める。",
+      "text": "If you intend to use the images, please download them to your server first.",
+      "url": "https://pixabay.com/api/docs/",
+      "how": "direct"
+    },
+    {
+      "field": "hotlink",
+      "summary": "返った画像の URL は、検索結果を一時的に見せるのに使える。恒久的な直リンクは不可。",
+      "text": "permanent hotlinking of images (using Pixabay URLs in your app) is not allowed",
+      "url": "https://pixabay.com/api/docs/",
+      "how": "direct"
+    },
+    {
+      "field": "automated_access",
+      "summary": "API への要求は 24 時間キャッシュする。",
+      "text": "requests must be cached for 24 hours",
+      "url": "https://pixabay.com/api/docs/",
+      "how": "direct"
+    },
+    {
+      "field": "automated_access",
+      "summary": "API は人の要求のための物。自動の問い合わせを大量に送らない。系統的にまとめて落とす事は不可。",
+      "text": "the API is made for real human requests; do not send lots of automated queries",
+      "url": "https://pixabay.com/api/docs/",
+      "how": "direct"
+    },
+    {
+      "field": "credit_api",
+      "summary": "API を使うなら、検索結果を見せる時に、画像と動画がどこの物かを使う人に示す。",
+      "text": "show your users where the images and videos are from, whenever search results are displayed",
+      "url": "https://pixabay.com/api/docs/",
+      "how": "direct"
+    },
+    {
+      "field": "commercial",
+      "summary": "禁止される使い方を除いて、落とす・使う・写す・変える事を、商用も含めて許す（Content License）。",
+      "text": "right to download, use, copy, modify or adapt the Content for commercial or non-commercial purposes",
+      "url": "https://pixabay.com/service/terms/",
+      "how": "browser"
+    },
+    {
+      "field": "redistribution",
+      "summary": "素材を、そのままの形（Standalone）で売る・配る事は禁止。",
+      "text": "You cannot sell or distribute Content (either in digital or physical form) on a Standalone basis.",
+      "url": "https://pixabay.com/service/license-summary/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "Standalone＝創作の手が加わらず、ほぼ元の形のままの物。",
+      "text": "Standalone means where no creative effort has been applied to the Content and it remains in substantially the same form",
+      "url": "https://pixabay.com/service/license-summary/",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app",
+      "summary": "ほかの素材・文字・編集と組み合わせて、新しい作品になっていれば、Standalone の利用ではない。",
+      "text": "is not Standalone use, so long as the combined effect is to make a \"new\" creative work",
+      "url": "https://pixabay.com/service/terms/",
+      "how": "browser"
+    },
+    {
+      "field": "credit",
+      "summary": "提供元と作者のクレジットは不要（あれば喜ばれる）。書き方の例がある。",
+      "text": "You do not need to credit Pixabay or the contributor of Content when you use it",
+      "url": "https://pixabay.com/service/terms/",
+      "how": "browser"
+    },
+    {
+      "field": "ai_training",
+      "summary": "許されていない目的のために、プログラムやロボットで自動で集める・抜き出す事は禁止。機械学習の目的も、名指しで含む。",
+      "text": "is strictly prohibited for all unauthorised purposes, including without limitation for machine learning purposes",
+      "url": "https://pixabay.com/service/terms/",
+      "how": "browser"
+    },
+    {
+      "field": "automated_access",
+      "summary": "許可なく、素材をまとめて・大規模に・系統的に写す事は禁止。",
+      "text": "Bulk, large-scale or systematic copying of Content is strictly prohibited",
+      "url": "https://pixabay.com/service/terms/",
+      "how": "browser"
+    }
+  ],
+  "unverified": [
+    "youtube_monetize_ok",
+    "content_id_risk",
+    "ai_training_ok",
+    "ai_edit_ok",
+    "embedding_in_app",
+    "automated_access.rate_limit（数）"
+  ],
+  "notes": [
+    "規約ページ（/service/terms/）と FAQ は素の取得では 403。規約は内蔵ブラウザで表示して字を読んだ。FAQ は読んでいない。",
+    "License Summary は「only the full Content License is legally binding」と自分で断っている。"
+  ]
+}

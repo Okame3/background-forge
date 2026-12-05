@@ -1,0 +1,223 @@
+{
+  "id": "pexels",
+  "name": "Pexels（写真・動画）",
+  "applies_to": [
+    "pexels",
+    "pexels_video"
+  ],
+  "terms_urls": [
+    "https://www.pexels.com/license/",
+    "https://www.pexels.com/terms-of-service/",
+    "https://www.pexels.com/api/documentation/"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "enumerated_prohibitions",
+    "basis": "quotes:store（広く許した上で、禁止する使い方＝Prohibited Uses を並べる型）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "basis": "quotes:store（素材に同じ Pexels License。CC0 の素材が混じる、という字はある）"
+  },
+  "redistribution": {
+    "value": "forbidden_standalone",
+    "basis": "quotes:redistribution（そのままの形＝Standalone での配布・販売が禁止。新しい作品に組み込めば Standalone ではない＝quotes:embedding_in_app。切る・色や大きさを変えるだけで「新しい作品」になるとは読まない）"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "quotes:embedding_in_app（組み合わせて新しい作品にすれば Standalone ではない、の字はある。素材を集めて渡す道具そのものについての字は「similar or competing service」の禁止だけ）"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:store"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "収益化（monetize）の字は無い。license ページに YouTube への投稿の例と、規約に商用可の字はある"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "Content ID についての字は読んだ三ページに無い"
+  },
+  "credit": {
+    "value": "optional",
+    "basis": "quotes:credit（素材のライセンスの上では、作者の表示は任意。API を使う時の提供元の表示は、別の欄＝provider_notice）"
+  },
+  "provider_notice": {
+    "value": "required",
+    "text": "Photos provided by Pexels（Pexels への目立つリンク）",
+    "basis": "quotes:credit_api（API を使う時の、提供元の表示。素材のライセンスが求める作者の表示＝credit とは別）"
+  },
+  "credit_text": "by [Contributor] via Pexels ／ API 利用時：Photos provided by Pexels（リンク）・Photo by John Doe on Pexels",
+  "credit_template": "by {author} via Pexels / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "quotes:ai_training（機械学習のための自動の収集は禁止。人が別の方法で手に入れた素材を学習に使う事そのものの字は無い）"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "改変可の字はある（quotes:store）が、AI での加工を名指しした字は無い"
+  },
+  "automated_access": {
+    "api": true,
+    "key_required": true,
+    "rate_limit": "200 requests per hour / 20,000 requests per month（既定）",
+    "scraping": "forbidden",
+    "hotlink": "unknown",
+    "basis": "quotes:automated_access, quotes:ai_training",
+    "agent_use": "not_stated",
+    "agent_basis": "quotes:automated_access（乱用しない・回数の上限、の字。エージェントからの呼び出しを名指しした字は無い）"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（落として使う事を広く許す字）"
+    },
+    "combine": {
+      "state": "explicit_allow",
+      "basis": "quotes:embedding_in_app（ほかの素材や編集と合わせて新しい作品にするのは、そのままの配布に当たらない）"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（改変を許す字）",
+      "caution": "切る・色や大きさを変えただけの物は、「新しい作品」にならない場合があります。素材として配る事はできません（公開先が standalone なら、禁止）。"
+    },
+    "transform": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（改変を許す字。AI での加工を名指しした字は無い）",
+      "caution": "改変を許す字は、通常の改変の話です。生成 AI での加工・外の AI サービスへ素材を送る事まで許されたとは読みません（method を渡してください）。変えた物でも、素材として配る事はできません。"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "quotes:ai_training（機械学習のための自動の収集は禁止。取得の方法で分かれる）",
+      "caution": "取得の方法で答えが分かれます（acquisition を渡してください）。",
+      "by_acquisition": {
+        "api": {
+          "state": "explicit_forbid",
+          "basis": "quotes:ai_training（機械学習の目的で、プログラムで自動で集める事は禁止）",
+          "reason": "提供元の決まりは、機械学習の目的で、API やサイトから自動で集める事を禁じています。"
+        },
+        "agent": {
+          "state": "explicit_forbid",
+          "basis": "quotes:ai_training（機械学習の目的で、プログラムやロボットで自動で集める事は禁止）",
+          "reason": "提供元の決まりは、機械学習の目的で、API やサイトから自動で集める事を禁じています。"
+        },
+        "manual": {
+          "state": "not_mentioned",
+          "basis": "quotes:ai_training（人が別の方法で手に入れた素材を学習に使う事そのものの字は無い）",
+          "caution": "学習そのものは書かれていません。同じ字から、一律には決められません。人が確かめます。"
+        }
+      }
+    },
+    "redistribute_raw": {
+      "state": "explicit_forbid",
+      "basis": "quotes:redistribution（そのままの形での配布・販売は禁止）",
+      "reason": "提供元の決まりは、素材を、そのままの形（Standalone）で売る・配る事を禁じています。素材集に入れる・素材として公開する事はできません。作品に組み込んで公開する事は、別の用途です。"
+    }
+  },
+  "other_prohibitions": [
+    {
+      "id": "competing_service",
+      "summary": "素材を使って・集めて、似た・競合するサービスを作る事は、用途に関係なく禁止。",
+      "basis": "quotes:embedding_in_app"
+    }
+  ],
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "禁止される使い方を除いて、落とす・使う・写す・変える事を、商用も含めて、取り消せない形で許す（Pexels License）。",
+      "text": "right to download, use, copy, modify or adapt the Content for commercial or non-commercial purposes",
+      "url": "https://www.pexels.com/terms-of-service/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "素材を、そのままの形（Standalone）で売る・配る事は禁止。画像・動画などのファイルとして、素材サイトを通して、印刷物や商品として、のどれも。",
+      "text": "You cannot sell or distribute the Content (either in digital or physical form) on a Standalone basis.",
+      "url": "https://www.pexels.com/terms-of-service/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "ほかの素材サイト・壁紙の場で、配り直さない・売らない。",
+      "text": "Don't redistribute or sell the photos and videos on other stock photo or wallpaper platforms.",
+      "url": "https://www.pexels.com/license/",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app",
+      "summary": "ほかの素材・文字・編集と組み合わせて、新しい作品になっていれば、Standalone の利用ではない。",
+      "text": "is not Standalone use, so long as the combined effect is to make a \"new\" creative work",
+      "url": "https://www.pexels.com/terms-of-service/",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app",
+      "summary": "素材を使って・集めて、似た・競合するサービスを作る事は禁止。",
+      "text": "use or compile any Content to replicate a similar or competing service to the Service",
+      "url": "https://www.pexels.com/terms-of-service/",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "提供元と作者のクレジットは不要（あれば喜ばれる）。書き方の例がある。",
+      "text": "You do not need to credit Pexels or the contributor of Content when you use it",
+      "url": "https://www.pexels.com/terms-of-service/",
+      "how": "direct"
+    },
+    {
+      "field": "credit_api",
+      "summary": "API を呼ぶ時は、Pexels への目立つリンクを出す（文字のリンクかロゴ）。",
+      "text": "Whenever you are doing an API request make sure to show a prominent link to Pexels.",
+      "url": "https://www.pexels.com/api/documentation/",
+      "how": "browser"
+    },
+    {
+      "field": "automated_access",
+      "summary": "API を乱用しない。既定の上限は 1 時間 200 回・1 か月 20,000 回。",
+      "text": "By default, the API is rate-limited to 200 requests per hour and 20,000 requests per month.",
+      "url": "https://www.pexels.com/api/documentation/",
+      "how": "browser"
+    },
+    {
+      "field": "automated_access",
+      "summary": "Pexels の中心の機能を写す・真似る事（壁紙アプリとして出す事も含む）は禁止。",
+      "text": "You may not copy or replicate core functionality of Pexels",
+      "url": "https://www.pexels.com/api/documentation/",
+      "how": "browser"
+    },
+    {
+      "field": "ai_training",
+      "summary": "許されていない目的のために、プログラムやロボットで自動で集める・抜き出す事は禁止。機械学習の目的も、名指しで含む。",
+      "text": "is strictly prohibited for all unauthorised purposes, including without limitation for machine learning purposes",
+      "url": "https://www.pexels.com/terms-of-service/",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "youtube_monetize_ok",
+    "content_id_risk",
+    "ai_training_ok",
+    "ai_edit_ok",
+    "embedding_in_app",
+    "automated_access.hotlink（API の画像 URL を直に使ってよいか・保存せよ／するなの字は API の説明ページに無かった）",
+    "切る・色や大きさを変えただけの物が Standalone のままかどうかの線（公開前の審査で、公式の解説に「それだけでは新しい作品にならない場合がある」という説明がある、という指摘があった。この札の引用には入っていない）",
+    "AI エージェントからの API の呼び出しを名指しした字"
+  ],
+  "notes": [
+    "API の説明ページは素の取得では 403。内蔵ブラウザで表示して字を読んだ。"
+  ]
+}

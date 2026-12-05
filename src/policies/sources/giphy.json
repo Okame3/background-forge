@@ -1,0 +1,163 @@
+{
+  "id": "giphy",
+  "name": "GIPHY",
+  "applies_to": [
+    "giphy"
+  ],
+  "terms_urls": [
+    "https://developers.giphy.com/docs/api/",
+    "https://support.giphy.com/hc/en-us/articles/360028134111-GIPHY-API-Terms-of-Service"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "api_terms",
+    "basis": "quotes:embedding_in_app・quotes:store（API は GIPHY とつながるアプリを作るためだけに許され、応答・URL・素材の保存を禁じる）"
+  },
+  "store": {
+    "value": "view_only",
+    "basis": "quotes:store（応答・URL・素材の写しを貯めない）"
+  },
+  "asset_license": {
+    "value": "per_asset",
+    "basis": "権利は投稿者ごとで一定しない。API はライセンスを返さない"
+  },
+  "redistribution": {
+    "value": "forbidden",
+    "basis": "quotes:redistribution（取った物で GIF の集まり・索引を作らない）"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "名指しの字は無い。API は GIPHY とつながるアプリを作るためだけ＝quotes:embedding_in_app"
+  },
+  "commercial": {
+    "value": "unknown",
+    "basis": "商用の字は読んだ二ページに無い（枠を上げる時に料金の話をする、とはある）"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "credit": {
+    "value": "required",
+    "basis": "quotes:credit"
+  },
+  "provider_notice": {
+    "value": "required",
+    "text": "Powered By GIPHY",
+    "basis": "quotes:credit"
+  },
+  "credit_text": "Powered By GIPHY（公式のロゴ）＋ある時は作った人・出どころの表示",
+  "credit_template": "Powered By GIPHY / {title} / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "automated_access": {
+    "api": true,
+    "key_required": true,
+    "rate_limit": "beta キーは 100 searches/API calls per hour",
+    "cache": "forbidden",
+    "mix_with_other_provider": "書面の承認なしに他所の検索結果と混ぜない",
+    "basis": "quotes:automated_access, quotes:store, quotes:redistribution",
+    "agent_use": "not_stated",
+    "agent_basis": "エージェントからの呼び出しを名指しした字は読んでいない（この道具は、見るだけの扱い）"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "not_mentioned",
+      "basis": "quotes:embedding_in_app（API を使えるのは GIPHY とつながるアプリを作るため、の字。作品に据える事を名指しした字は無い）"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "学習についての字は無い"
+    },
+    "redistribute_raw": {
+      "state": "explicit_forbid",
+      "basis": "quotes:store・quotes:redistribution（写しを貯めない。取った物で GIF の集まり・索引を作らない）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "API の応答・メディアの URL・素材の写しを、キャッシュしない・保存しない。",
+      "text": "Do not cache API responses or media URLs or cache or store copies of GIPHY's media assets.",
+      "url": "https://developers.giphy.com/docs/api/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "API で得た物で、GIF のデータベース・目録・索引を作らない。書面の承認なしに、ほかの提供元の検索結果と混ぜない。",
+      "text": "you shall not commingle Giphy search results with search results of another provider without Giphy's express written approval",
+      "url": "https://support.giphy.com/hc/en-us/articles/360028134111-GIPHY-API-Terms-of-Service",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app",
+      "summary": "API の許しは、提供元のサービスとつながるアプリを作るためだけの、限られた・取り消せる許し。",
+      "text": "solely to allow for the creation of software applications that interface with Giphy’s products and services",
+      "url": "https://support.giphy.com/hc/en-us/articles/360028134111-GIPHY-API-Terms-of-Service",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "API を使うアプリは、使う所に「Powered By GIPHY」を目立つように出す。",
+      "text": "conspicuously display \"Powered By GIPHY\" attribution marks where the API is utilized",
+      "url": "https://developers.giphy.com/docs/api/",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "API で得た物には正しく帰属を付ける。偽らない。",
+      "text": "You agree to properly attribute all pieces of content that you obtain through the API",
+      "url": "https://support.giphy.com/hc/en-us/articles/360028134111-GIPHY-API-Terms-of-Service",
+      "how": "direct"
+    },
+    {
+      "field": "automated_access",
+      "summary": "最初のキー（beta）は、1 時間に 100 回まで。",
+      "text": "rate limited (100 searches/API calls per hour.)",
+      "url": "https://developers.giphy.com/docs/api/",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "commercial",
+    "youtube_monetize_ok",
+    "content_id_risk",
+    "ai_training_ok",
+    "ai_edit_ok",
+    "embedding_in_app"
+  ],
+  "notes": [
+    "GIPHY 全体の Terms of Service（API Terms が取り込んでいる方）は読んでいない。"
+  ]
+}

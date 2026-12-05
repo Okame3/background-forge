@@ -1,0 +1,162 @@
+{
+  "id": "otologic",
+  "name": "OtoLogic",
+  "applies_to": [
+    "otologic"
+  ],
+  "terms_urls": [
+    "https://otologic.jp/free/license.html",
+    "https://otologic.jp/free/faq.html"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "standard_license",
+    "basis": "quotes:store（サイトの音素材は CC BY 4.0）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store（CC BY 4.0）"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "license": "CC BY 4.0",
+    "basis": "quotes:store（全部の素材が CC BY 4.0）"
+  },
+  "redistribution": {
+    "value": "allowed_with_credit",
+    "basis": "quotes:redistribution"
+  },
+  "embedding_in_app": {
+    "value": "allowed_with_credit",
+    "basis": "quotes:embedding_in_app（ゲーム・アプリは画面の中に表記、の字がある）"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": true,
+    "basis": "quotes:commercial（「収益化利用」）"
+  },
+  "content_id_risk": {
+    "value": "possible",
+    "basis": "quotes:content_id（クラシックのカバー曲に、外の管理会社からの誤検知がある、とサイトが書いている）"
+  },
+  "credit": {
+    "value": "required",
+    "basis": "quotes:credit"
+  },
+  "credit_text": "使用した音素材：OtoLogic(https://otologic.jp) ／ BGM by OtoLogic(CC BY 4.0)",
+  "credit_template": "使用した音素材：OtoLogic(https://otologic.jp)",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "改変可（編集・加工・編曲）の字はあるが、AI を名指しした字は無い"
+  },
+  "automated_access": {
+    "api": false,
+    "basis": "自動で取る事・直リンクについての字は、読んだ二ページに無い（API の有無も字では未確認＝見当たらなかっただけ）"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "「利用するメディアの種類を問いません（動画・ラジオ・ゲームなど）」"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:store・quotes:commercial（クレジットを表示すれば使える。営利・収益化も可）"
+    },
+    "combine": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（CC BY 4.0）"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "編集・加工・編曲してよい、という字がページにある（CC BY 4.0）"
+    },
+    "transform": {
+      "state": "explicit_allow",
+      "basis": "編集・加工・編曲してよい、という字がページにある（CC BY 4.0。AI を名指しした字は無い）"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "学習についての字は無い"
+    },
+    "redistribute_raw": {
+      "state": "explicit_allow",
+      "basis": "quotes:redistribution（クレジットが引き継がれる限り、素材そのものの再配布も可）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "素材は CC BY 4.0。提供元のクレジットを表示すれば無料で使える。",
+      "text": "当サイトのサウンド素材はCCライセンス（CC BY 4.0）で提供されており",
+      "url": "https://otologic.jp/free/license.html",
+      "how": "direct"
+    },
+    {
+      "field": "commercial",
+      "summary": "営利目的でも使える。",
+      "text": "・営利目的の利用も問題ありません（商業・収益化利用など）",
+      "url": "https://otologic.jp/free/license.html",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "作った作品を公開する時に、この元の素材を使っている事が伝わる表示を付ける。",
+      "text": "表示（権利者表記）を一緒につけてください",
+      "url": "https://otologic.jp/free/license.html",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "表示の書き方の例。",
+      "text": "例1:使用した音素材：OtoLogic(https://otologic.jp)",
+      "url": "https://otologic.jp/free/faq.html",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "クレジットが引き継がれる限り、素材そのものを人に配り直してもよい（CC BY 4.0）。",
+      "text": "素材そのものを第三者に再配布し、自由に他者と共有することもできます",
+      "url": "https://otologic.jp/free/faq.html",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app",
+      "summary": "ゲームやアプリでは、画面の中に表示する。",
+      "text": "・ゲームやアプリであれば画面内に表記",
+      "url": "https://otologic.jp/free/faq.html",
+      "how": "direct"
+    },
+    {
+      "field": "content_id",
+      "summary": "カバー曲への外からの申し立ては、ほとんどが自動判別の誤検知、という説明。",
+      "text": "そのほとんどはYouTubeの自動判別システムによる誤検知です",
+      "url": "https://otologic.jp/free/faq.html",
+      "how": "direct"
+    },
+    {
+      "field": "content_id",
+      "summary": "この元の BGM を使った動画を Content ID に登録する事は、ライセンス違反。",
+      "text": "BGMを利用したYouTube動画をContent IDに登録する",
+      "url": "https://otologic.jp/free/faq.html",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "ai_training_ok",
+    "ai_edit_ok",
+    "automated_access"
+  ],
+  "notes": []
+}

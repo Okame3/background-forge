@@ -1,0 +1,167 @@
+{
+  "id": "openverse",
+  "name": "Openverse",
+  "applies_to": [
+    "openverse",
+    "openverse_audio"
+  ],
+  "terms_urls": [
+    "https://docs.openverse.org/terms_of_service.html",
+    "https://docs.openverse.org/api/reference/authentication_and_throttling.html"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "standard_license",
+    "basis": "quotes:store・quotes:credit（中身は作品ごとの CC ライセンス。Openverse 自身は中身を持たず、作品ごとのライセンスと元のサイトの決まりに従え、と書く）"
+  },
+  "store": {
+    "value": "unknown",
+    "basis": "quotes:store（Openverse は中身を持たず、権利も確かめない＝作品ごとのライセンスと元のサイトの決まりに従う）"
+  },
+  "asset_license": {
+    "value": "per_asset",
+    "verify_at_source": true,
+    "basis": "quotes:store（Openverse はライセンスの状態を確かめていない・保証しない。素材ごとに元ページで確かめる）"
+  },
+  "redistribution": {
+    "value": "unknown",
+    "basis": "作品ごとのライセンスによる（Openverse の規約には一律の字が無い）"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "作品ごとのライセンスによる。API で作った物には「Openverse を使って作ったが公認ではない」の表示が要る＝quotes:app_notice"
+  },
+  "commercial": {
+    "value": "unknown",
+    "basis": "作品ごと。Openverse 自体の商用利用には料金を課す権利を留保＝quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "字は無い（作品ごと）"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "credit": {
+    "value": "required",
+    "basis": "quotes:credit（CC ライセンスの作品には正しい帰属表示）"
+  },
+  "provider_notice": {
+    "value": "required",
+    "text": "Openverse を使って作った事と、Openverse の認定ではない事を示す",
+    "basis": "quotes:app_notice（API を使って作ったアプリに求める表示。素材ごとの CC の表示＝credit とは別）"
+  },
+  "credit_text": "作品ごとの CC の帰属表示（作者・題・ライセンス・元の URL）。型の字は規約ページに無い",
+  "credit_template": "\"{title}\" by {author} / {license} ({license_url}) / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "字は無い（作品ごとのライセンスの改変可否による）"
+  },
+  "automated_access": {
+    "api": true,
+    "key_required": "無しでも使えるが、登録すると standard の枠（quotes:automated_access_tiers）",
+    "rate_limit": "unknown（数は読んだページに無い）",
+    "scraping": "forbidden",
+    "basis": "quotes:automated_access",
+    "agent_use": "not_stated",
+    "agent_basis": "quotes:automated_access（上限を守る・スクレイピングしない、の字。エージェントからの呼び出しを名指しした字は無い）"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "not_mentioned",
+      "basis": "素材ごとのライセンスによる（ND は改変した物を出せない・NC は非営利のみ・SA は同じ条件で出す）"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "素材ごとのライセンスによる（ND は改変した物を出せない・NC は非営利のみ・SA は同じ条件で出す）"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "素材ごとのライセンスによる（ND は改変した物を出せない・NC は非営利のみ・SA は同じ条件で出す）"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "素材ごとのライセンスによる（ND は改変した物を出せない・NC は非営利のみ・SA は同じ条件で出す）"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "学習についての字は無い"
+    },
+    "redistribute_raw": {
+      "state": "not_mentioned",
+      "basis": "素材ごとのライセンスによる（ND は改変した物を出せない・NC は非営利のみ・SA は同じ条件で出す）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "automated_access",
+      "summary": "回数の上限と登録の決まりを守る。カタログをスクレイピングしない。上限を回避しない。",
+      "text": "You must not scrape the content in the Openverse catalog",
+      "url": "https://docs.openverse.org/terms_of_service.html",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "素材とメタデータに付く条件に従う。CC の作品には正しい表示を付ける。",
+      "text": "providing proper attribution to CC-licensed works",
+      "url": "https://docs.openverse.org/terms_of_service.html",
+      "how": "direct"
+    },
+    {
+      "field": "store",
+      "summary": "Openverse は素材を持たず、ライセンスの状態を確かめていない・保証しない。使う権利があるかは、使う人が自分で確かめる。",
+      "text": "You are responsible for independently verifying whether you have the right to use the content and data",
+      "url": "https://docs.openverse.org/terms_of_service.html",
+      "how": "direct"
+    },
+    {
+      "field": "app_notice",
+      "summary": "API を使って作ったアプリは、Openverse を使って作った事と、Openverse の認定ではない事を、目立つように示す。",
+      "text": "you must prominently indicate that it was made using Openverse but is not endorsed or certified by Openverse",
+      "url": "https://docs.openverse.org/terms_of_service.html",
+      "how": "direct"
+    },
+    {
+      "field": "commercial",
+      "summary": "Openverse の商用の利用・負荷の大きい利用には、料金を求める権利を留保している。",
+      "text": "reserves the right to charge fees for commercial uses of Openverse and/or for heavy usage",
+      "url": "https://docs.openverse.org/terms_of_service.html",
+      "how": "direct"
+    },
+    {
+      "field": "automated_access_tiers",
+      "summary": "認証（登録）すると、standard の枠（少し高い上限）になる。",
+      "text": "standard: The default rate limit that anyone is able to unlock simply by authenticating.",
+      "url": "https://docs.openverse.org/api/reference/authentication_and_throttling.html",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "store",
+    "redistribution",
+    "embedding_in_app",
+    "commercial",
+    "youtube_monetize_ok",
+    "content_id_risk",
+    "ai_training_ok",
+    "ai_edit_ok",
+    "automated_access.rate_limit（数）"
+  ],
+  "notes": [
+    "元の字は改行で折られていたので、一文につなげて引いた（語は変えていない）。箇条書きの項を ; のままつないでいる。"
+  ]
+}

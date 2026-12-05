@@ -1,0 +1,97 @@
+{
+  "id": "manual",
+  "name": "手で登録した素材",
+  "applies_to": [
+    "manual"
+  ],
+  "terms_urls": [],
+  "checked_on": "self",
+  "license_style": {
+    "value": "unclear",
+    "basis": "出どころごとに決まりが違う。登録する人が、出典とライセンスを書く"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "手元にあるファイルを、登録する人の責任で載せる"
+  },
+  "asset_license": {
+    "value": "per_asset",
+    "basis": "手で登録した素材は、一つずつ出どころが違う。登録した人の記載を、元で確かめる"
+  },
+  "redistribution": {
+    "value": "unknown",
+    "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+  },
+  "commercial": {
+    "value": "unknown",
+    "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+  },
+  "credit": {
+    "value": "unknown",
+    "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+  },
+  "credit_text": "",
+  "credit_template": "\"{title}\" by {author} / {license} ({license_url}) / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+  },
+  "automated_access": {
+    "api": false,
+    "basis": "この口は外へ取りに行かない"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "not_mentioned",
+      "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+    },
+    "redistribute_raw": {
+      "state": "not_mentioned",
+      "basis": "登録した時に書いた出典とライセンスに従う（この札からは決まらない）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [],
+  "unverified": [],
+  "notes": []
+}

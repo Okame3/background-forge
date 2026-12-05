@@ -1,0 +1,8 @@
+node_modules/
+.env
+# 素材はこの倉庫に入れない（フォルダだけ残す）
+background_assets/*
+!background_assets/.gitkeep
+*.log
+__pycache__/
+*.pyc

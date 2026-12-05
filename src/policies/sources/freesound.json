@@ -1,0 +1,186 @@
+{
+  "id": "freesound",
+  "name": "Freesound",
+  "applies_to": [
+    "freesound"
+  ],
+  "terms_urls": [
+    "https://freesound.org/help/tos_api/",
+    "https://freesound.org/help/faq/",
+    "https://freesound.org/help/tos_web/"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "standard_license",
+    "basis": "quotes:commercial・quotes:redistribution（音ごとの CC ライセンス：CC0／BY／BY-NC。API の使い方は、別に API の決まりが縛る）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store（API では、許された事に要るだけの途中の写し。音ごとのライセンスに従う）"
+  },
+  "asset_license": {
+    "value": "per_asset",
+    "verify_at_source": false,
+    "basis": "音ごとに CC ライセンスが違う（quotes:commercial）。ライセンスは、投稿者がこの提供元の上で選んだ物を API が返す"
+  },
+  "redistribution": {
+    "value": "allowed_with_credit",
+    "basis": "quotes:redistribution（音ごとの CC ライセンスに従う：CC0／BY／BY-NC。ライセンスに反する保存・再配布は禁止）"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "名指しの字は無い（音ごとのライセンスによる）"
+  },
+  "commercial": {
+    "value": "unknown",
+    "basis": "音ごと（BY-NC は稼げない）。API の商用利用は一件ずつ大学と交渉＝quotes:commercial_api"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "字は無い（BY-NC の音は稼ぐ作品に使えない＝quotes:commercial）"
+  },
+  "content_id_risk": {
+    "value": "possible",
+    "basis": "quotes:content_id（サイト自身が、加工していない音が曲に入り Content ID に登録されると一致が出る、と説明している）"
+  },
+  "credit": {
+    "value": "required",
+    "basis": "quotes:credit（BY と BY-NC は必須。CC0 は要らないが、作者を名乗ってはいけない）"
+  },
+  "provider_notice": {
+    "value": "unknown",
+    "basis": "API の利用に伴う提供元の表示の字は、読んだページに無い（音ごとの CC の表示は credit）"
+  },
+  "credit_text": "\"sound1\" by user1 ( http://freesound.org/s/soundID/ ) licensed under CCBYNC 4.0",
+  "credit_template": "\"{title}\" by {author} ( {source_url} ) licensed under {license}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "quotes:ai_training（音ごとのライセンスを守れば一般には可。上げた人の生成 AI についての好みの札が別にある。大量に落とすなら API でなく Data Packs）"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "automated_access": {
+    "api": true,
+    "key_required": true,
+    "rate_limit": "unknown（数は規約に無い。呼び出しの数は絞られうる）",
+    "scraping": "forbidden",
+    "bulk": "大量は Data Packs Portal へ",
+    "basis": "quotes:automated_access, quotes:ai_training",
+    "agent_use": "not_stated",
+    "agent_basis": "quotes:automated_access（ロボット・スクレイピングの禁止の字。API をエージェントが呼ぶ事を名指しした字は無い）"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:commercial（音ごとのライセンスの範囲で使える。BY は表示・NC は非営利）"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（音ごとのライセンスによる）"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（音ごとのライセンスによる）"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（音ごとのライセンスによる）"
+    },
+    "ai_training": {
+      "state": "explicit_allow",
+      "basis": "quotes:ai_training（音ごとの CC ライセンスを守れば一般には可、と FAQ にある。BY は表示・NC は除く。大量に要るなら API でなく Data Packs）"
+    },
+    "redistribute_raw": {
+      "state": "not_mentioned",
+      "basis": "quotes:redistribution（音ごとのライセンスによる。ライセンスに反する再配布は禁止）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "API の決まり：許された事をするのに要るだけの、途中の写しを作ってよい。要らなくなったら消す。",
+      "text": "Make limited intermediate copies of Content only as necessary to perform an activity permitted under these terms.",
+      "url": "https://freesound.org/help/tos_api/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "素材のライセンス（Content Licenses）に反する形で、使う・写す・配る・商用にする事は禁止。",
+      "text": "in breach of the Content Licenses",
+      "url": "https://freesound.org/help/tos_api/",
+      "how": "direct"
+    },
+    {
+      "field": "commercial_api",
+      "summary": "API の商用の利用の条件は、提供元と個別に決める。",
+      "text": "Terms for commercial use of the API will be negotiated on a case by case basis with UPF",
+      "url": "https://freesound.org/help/tos_api/",
+      "how": "direct"
+    },
+    {
+      "field": "commercial",
+      "summary": "音ごとのライセンスの説明：zero はほぼ自由（作者を偽るのは不可）・attribution は作者の表示・noncommercial は作った物で収益を得られない。",
+      "text": "\"Noncommercial\" works like attribution, but you can't earn any money with the piece of work you create!",
+      "url": "https://freesound.org/help/faq/",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "クレジットの書き方の例（音の名前・作者・URL・ライセンス）。",
+      "text": "\"sound1\" by user1 ( http://freesound.org/s/soundID/ ) licensed under CCBYNC 4.0",
+      "url": "https://freesound.org/help/faq/",
+      "how": "direct"
+    },
+    {
+      "field": "content_id",
+      "summary": "この元の音を含む曲が Content ID に登録されると、同じ音を使った別の動画が一致として検出されうる。",
+      "text": "the ID scan will discover a match",
+      "url": "https://freesound.org/help/faq/",
+      "how": "direct"
+    },
+    {
+      "field": "automated_access",
+      "summary": "ロボット・スクレイピングで取る事、似たデータベースを作る事は禁止。",
+      "text": "Use robots, spiders, scraping or other technology to access or use Content",
+      "url": "https://freesound.org/help/tos_api/",
+      "how": "direct"
+    },
+    {
+      "field": "ai_training",
+      "summary": "学習への利用は、音ごとの CC ライセンスを守る限り可（BY は表示・商用の学習なら NC を除く）。",
+      "text": "yes as long as individual sounds' Creative Commons licenses are respected",
+      "url": "https://freesound.org/help/faq/",
+      "how": "direct"
+    },
+    {
+      "field": "ai_training",
+      "summary": "大量に落とす時は、API ではなく、別の入口（Data Packs Portal）を使う。",
+      "text": "for downloading large amounts of data you should use the Freesound Data Packs Portal instead of the Freesound API",
+      "url": "https://freesound.org/help/faq/",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "embedding_in_app",
+    "commercial（音ごと・API の商用は交渉）",
+    "youtube_monetize_ok",
+    "ai_edit_ok",
+    "automated_access.rate_limit（数。API の説明書 docs/api/overview.html は今回読んでいない）"
+  ],
+  "notes": [
+    "a)〜i) の禁止の列は「You will not facilitate or enable others to:」に続く項。c) と f) は禁止される事の字。",
+    "credit の引用は、元のページで二行に分かれている字を一つにつないだ。",
+    "tos_web（サイトの規約）は取れたが、自動で取る事・学習についての語は当たらなかった。"
+  ]
+}

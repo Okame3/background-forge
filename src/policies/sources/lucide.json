@@ -1,0 +1,132 @@
+{
+  "id": "lucide",
+  "name": "Lucide",
+  "applies_to": [
+    "lucide"
+  ],
+  "terms_urls": [
+    "https://lucide.dev/license",
+    "https://raw.githubusercontent.com/lucide-icons/lucide/main/LICENSE"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "standard_license",
+    "basis": "quotes:store（ISC License）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store（ISC）"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "license": "ISC",
+    "basis": "quotes:store（ISC。Feather 由来の一部は MIT＝同じく寛容なライセンス）"
+  },
+  "redistribution": {
+    "value": "allowed_with_license_notice",
+    "basis": "quotes:store（著作権の表示とこの許しの字を、全ての写しに付ける）。※頼まれた三択に無い値"
+  },
+  "embedding_in_app": {
+    "value": "allowed_with_license_notice",
+    "basis": "quotes:store"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:store（for any purpose with or without fee）"
+  },
+  "youtube_monetize_ok": {
+    "value": "not_applicable",
+    "basis": "アイコン"
+  },
+  "content_id_risk": {
+    "value": "not_applicable",
+    "basis": "アイコン"
+  },
+  "credit": {
+    "value": "required",
+    "basis": "ライセンスの字（著作権表示＋許しの字）を写しに付ける。画面に名前を出す決まりではない"
+  },
+  "provider_notice": {
+    "value": "none",
+    "basis": "提供元（API）としての表示の求めは無い。許諾文を付ける事は、ライセンスの条件（credit）"
+  },
+  "credit_text": "Copyright (c) 2026 Lucide Icons and Contributors ＋ ISC の本文（Feather から来たアイコンには MIT と Copyright (c) 2013-present Cole Bemis）",
+  "credit_template": "Icons by Lucide Contributors / ISC License ({license_url})",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "名指しの字は無い（for any purpose）"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "名指しの字は無い（modify 可）"
+  },
+  "automated_access": {
+    "api": false,
+    "basis": "npm／GitHub で配られている物。自動で取る事を縛る字はライセンスに無い"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（どんな目的にも使える）"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（ISC）"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（改変を許す字）"
+    },
+    "transform": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（改変を許す字）"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（ISC）"
+    },
+    "redistribute_raw": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（配ってよい。著作権の表示と許しの字を、全部の写しに付ける事が条件）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "ISC ライセンス。使う・写す・変える・配る事を、著作権と許諾の表示を全部の写しに付ける条件で許す。",
+      "text": "provided that the above copyright notice and this permission notice appear in all copies",
+      "url": "https://lucide.dev/license",
+      "how": "direct"
+    },
+    {
+      "field": "feather",
+      "summary": "Feather 由来のアイコンは MIT ライセンス。",
+      "text": "The MIT License (MIT) (for the icons listed above)",
+      "url": "https://lucide.dev/license",
+      "how": "direct"
+    },
+    {
+      "field": "feather",
+      "summary": "MIT の条件：写しに著作権と許諾の表示を付ける。",
+      "text": "shall be included in all copies or substantial portions of the Software",
+      "url": "https://lucide.dev/license",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "ai_training_ok",
+    "ai_edit_ok"
+  ],
+  "notes": [
+    "ページの下に「Released under the ISC License.」の字。Feather 由来のアイコンの名前の列はライセンスのページにある。"
+  ]
+}

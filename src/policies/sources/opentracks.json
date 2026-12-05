@@ -1,0 +1,181 @@
+{
+  "id": "opentracks",
+  "name": "OpenTracks（旧 DOVA-SYNDROME）",
+  "applies_to": [
+    "opentracks"
+  ],
+  "terms_urls": [
+    "https://opentracks.com/help/articles/license/",
+    "https://opentracks.com/help/articles/youtube/"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "unclear",
+    "basis": "quotes:commercial（許す使い方を「以下の態様により」と並べ、別に禁止の列も持つ型。並んだ許しの外は、許しの外と読みうる）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store（落とした音源は、公開が終わった後も、落とした時の条件で使える）"
+  },
+  "asset_license": {
+    "value": "per_asset",
+    "basis": "サイトのライセンスに加えて、作曲者ごとの利用条件がある（quotes:content_id）"
+  },
+  "redistribution": {
+    "value": "forbidden",
+    "basis": "quotes:redistribution"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "quotes:embedding_in_app（聴かせるのが主な物・再生のほかに主な働きの無い物は禁止。変換せず、使う人が音のファイルに楽に届く形も禁止）"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "収益化を名指しした字は、読んだ二ページに無い（営利可・背景音楽としての利用の字はある）"
+  },
+  "content_id_risk": {
+    "value": "possible",
+    "basis": "quotes:content_id（決まりに反する使い方には、権利者か代理の TRACKS Inc. から申し立てがありうる。誤った申し立ての事も書いてある）"
+  },
+  "credit": {
+    "value": "optional",
+    "basis": "quotes:credit（原則不要。一部の使い方では必須＝その中身はヘルプにあり、読んでいない）"
+  },
+  "credit_text": "作曲者・効果音制作者の名前と、サイトの名前（できる範囲で）。決まった型の字は無い",
+  "credit_template": "{title} / {author} / OpenTracks",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": false,
+    "basis": "quotes:ai_training"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "加工（編集・エフェクト・フェード）は可。AI での加工を名指しした字は無い"
+  },
+  "automated_access": {
+    "api": "unknown",
+    "basis": "自動で取る事・直リンクの字は、読んだ二ページに無い。12/1 から無料アカウントと有料メンバーシップが始まった、の知らせがページの上にある"
+  },
+  "platform_scope": {
+    "value": "ugc_only_for_music_works",
+    "basis": "quotes:platform（音源を元にした音楽作品を出せるのは、YouTube・TikTok などの UGC サービスの上だけ。背景音楽としての利用には場の限りの字は無い）"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:commercial（制作物に無償で使える）。ただし quotes:embedding_in_app（聴かせるのが主な物・音のファイルに楽に届く形は禁止）"
+    },
+    "combine": {
+      "state": "explicit_allow",
+      "basis": "quotes:commercial（あらゆる制作物に使える）"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "編集・エフェクト・フェードなどの加工は可、という字がライセンスにある（AI での加工を名指しした字は無い）"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "quotes:platform（音源を元にした音楽作品を出せる場は UGC サービスの上、という条件の字がある。作り変えそのものを AI がしてよいかの字は無い）"
+    },
+    "ai_training": {
+      "state": "explicit_forbid",
+      "basis": "quotes:ai_training（AI のトレーニングに使うのは禁止）"
+    },
+    "redistribute_raw": {
+      "state": "explicit_forbid",
+      "basis": "quotes:redistribution（配布・販売は禁止）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "commercial",
+      "summary": "営利・非営利、個人・法人を問わず、制作物に無償で使える。",
+      "text": "営利（商用）・非営利、また、個人・法人を問わず",
+      "url": "https://opentracks.com/help/articles/license/",
+      "how": "direct"
+    },
+    {
+      "field": "store",
+      "summary": "サイトでの公開が終わった後も、落とした時のライセンスの条件で使い続けられる。",
+      "text": "ダウンロードした当時の当ライセンスの条件に基づいて音源を利用することができます",
+      "url": "https://opentracks.com/help/articles/license/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "音源を配る・売る事は、表示や営利の有無を問わず禁止。",
+      "text": "音源を配布、または販売すること",
+      "url": "https://opentracks.com/help/articles/license/",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app",
+      "summary": "音源を聴かせる事が主な目的の製品・アプリなどへの利用は禁止（運営との別の合意があれば別）。",
+      "text": "エンドユーザーに音源を聴かせることを主な目的とした",
+      "url": "https://opentracks.com/help/articles/license/",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app",
+      "summary": "変換せずに、使う人が音源のファイルに簡単に触れて写せる状態での利用は禁止（条件つきの例外あり）。",
+      "text": "エンドユーザーが容易に音源ファイルに音声ファイルとしてアクセス、複製が可能な状態での利用",
+      "url": "https://opentracks.com/help/articles/license/",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "著作権・クレジットの表示は原則不要。一部の使い方では必須。",
+      "text": "表示は原則不要です。",
+      "url": "https://opentracks.com/help/articles/license/",
+      "how": "direct"
+    },
+    {
+      "field": "ai_training",
+      "summary": "音源を AI の学習に使う事は禁止。",
+      "text": "11. 音源を AIのトレーニングに使用すること",
+      "url": "https://opentracks.com/help/articles/license/",
+      "how": "direct"
+    },
+    {
+      "field": "platform",
+      "summary": "作った音楽作品を、利用者投稿型の無償の配信サービスで配信できる。",
+      "text": "ユーザー投稿型の無償視聴可能なインターネットサービス",
+      "url": "https://opentracks.com/help/articles/license/",
+      "how": "direct"
+    },
+    {
+      "field": "content_id",
+      "summary": "ライセンスや作曲者の条件に反する動画には、権利者から著作権侵害の申し立てがありうる。",
+      "text": "著作権侵害の申し立てが行われる場合があります",
+      "url": "https://opentracks.com/help/articles/youtube/",
+      "how": "direct"
+    },
+    {
+      "field": "content_id",
+      "summary": "音源や、それを使った楽曲を、Content ID などのフィンガープリントに登録する事は禁止。",
+      "text": "フィンガープリント（YouTubeにおいては Content IDをいうがこれに限られません）に登録すること",
+      "url": "https://opentracks.com/help/articles/license/",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "youtube_monetize_ok",
+    "ai_edit_ok",
+    "automated_access",
+    "credit が必須になる「一部の利用形態」の中身",
+    "embedding_in_app（8 の「一定の条件」の中身）",
+    "作曲者ごとの利用条件"
+  ],
+  "notes": [
+    "番号つきの 6・7・8・11・14 は「次に該当する用途・方法における音源の利用を禁じます。」に続く禁止の列の字。",
+    "政治・宗教などの制作物での使用の禁止（作曲者の許しがあれば別）、JASRAC などへの登録の禁止の字もある。"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "wikimedia_commons",
+  "name": "Wikimedia Commons",
+  "applies_to": [
+    "wikimedia",
+    "wikimedia_commons"
+  ],
+  "terms_urls": [
+    "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+    "https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "standard_license",
+    "basis": "quotes:redistribution（ファイルごとのライセンス：帰属・ライセンスの表示・同じ条件での継承を求める物がある）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store（落とすか直リンクして使う。ライセンスの条件はファイルごと）"
+  },
+  "asset_license": {
+    "value": "per_asset",
+    "verify_at_source": true,
+    "basis": "quotes:redistribution（ライセンスはファイルごと。ファイルのページで確かめる）"
+  },
+  "redistribution": {
+    "value": "allowed_with_credit",
+    "basis": "quotes:redistribution（ファイルごとのライセンスによる：帰属・ライセンス表示・同じ条件での継承が要る物がある。パブリックドメインは帰属が法的には要らない場合がある）"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "アプリへの組み込みを名指しした字は無い（ファイルごとのライセンスによる）"
+  },
+  "commercial": {
+    "value": "unknown",
+    "basis": "ファイルごと。人物の写った物は商用に本人の同意が要る場合がある＝quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "credit": {
+    "value": "required",
+    "basis": "quotes:credit（ライセンスが求める時。求めない物もある）"
+  },
+  "provider_notice": {
+    "value": "unknown",
+    "basis": "提供元としての表示の字は読んでいない（ファイルごとのライセンスの表示は credit）"
+  },
+  "credit_text": "作者（上げた人ではなく作った人）＋ライセンス名とリンク。型は Commons:Credit line を見よ、と書いてある（そのページは読んでいない）",
+  "credit_template": "\"{title}\" by {author} / {license} ({license_url}) / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "字は無い（改変した物を同じ条件で出す決まりのライセンスがある＝quotes:redistribution）"
+  },
+  "automated_access": {
+    "api": true,
+    "key_required": false,
+    "user_agent": "連絡先入りの User-Agent が要る（無いと断りなく遮断されうる）",
+    "hotlink": "できるが勧めない",
+    "basis": "quotes:automated_access, quotes:hotlink",
+    "agent_use": "not_stated",
+    "agent_basis": "quotes:automated_access（スクリプトは連絡先の入った User-Agent を名乗る、の字）"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（落とすか直リンクして使う。条件はファイルごと）"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "素材ごとのライセンスによる（ND は改変した物を出せない・NC は非営利のみ・SA は同じ条件で出す）"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "素材ごとのライセンスによる（ND は改変した物を出せない・NC は非営利のみ・SA は同じ条件で出す）"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "素材ごとのライセンスによる（ND は改変した物を出せない・NC は非営利のみ・SA は同じ条件で出す）"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "学習についての字は無い"
+    },
+    "redistribute_raw": {
+      "state": "not_mentioned",
+      "basis": "quotes:redistribution（素材ごとのライセンスによる（ND は改変した物を出せない・NC は非営利のみ・SA は同じ条件で出す））"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "ファイルは、落としても、直リンクでも使える。",
+      "text": "Download or hotlink the file, and use it.",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "ライセンスによって、作者の表示・ライセンスの明示・変えた物にも同じ自由なライセンスを付ける事、が求められる。",
+      "text": "some licenses require that if you modify the work, your modifications must also be similarly freely licensed",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "表示の仕方の指定が無く、ライセンスが表示を求める時は、Commons:Credit line の案内を見る。",
+      "text": "see Commons:Credit line for a guide on how to do it",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "アップロードした人が作者でない時は、作者の方をクレジットする。",
+      "text": "If the uploader is not the content creator, it is the content creator who must be credited, not the uploader.",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "how": "direct"
+    },
+    {
+      "field": "commercial",
+      "summary": "例：人物の写った画像の商用の利用は、撮った人だけでなく、写っている人の同意が要る事がある。",
+      "text": "commercial use of images of people may require the explicit agreement of the subject",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "how": "direct"
+    },
+    {
+      "field": "hotlink",
+      "summary": "URL を埋めて直に使う事もできるが、勧められていない。",
+      "text": "Directly using a Commons file via embedding its URL (\"hotlinking\") is also possible, but is not recommended.",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "how": "direct"
+    },
+    {
+      "field": "automated_access",
+      "summary": "スクリプトは、連絡先の入った User-Agent を名乗る。無いと断りなく遮断されうる。",
+      "text": "Scripts should use an informative User-Agent string with contact information, or they may be blocked without notice.",
+      "url": "https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "embedding_in_app",
+    "commercial（ファイルごと）",
+    "youtube_monetize_ok",
+    "content_id_risk",
+    "ai_training_ok",
+    "ai_edit_ok",
+    "credit_text の型（Commons:Credit line は未読）"
+  ],
+  "notes": [
+    "箇条書きの三項を ; のままつないで一つにした（語は変えていない）。"
+  ]
+}

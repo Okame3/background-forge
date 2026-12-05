@@ -1,0 +1,129 @@
+{
+  "id": "kenney",
+  "name": "Kenney",
+  "applies_to": [
+    "kenney"
+  ],
+  "terms_urls": [
+    "https://kenney.nl/support"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "standard_license",
+    "basis": "quotes:commercial（素材ページの素材は CC0＝パブリックドメイン）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:commercial（CC0）"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "license": "CC0",
+    "basis": "quotes:commercial（素材のページの物は全部 CC0）"
+  },
+  "redistribution": {
+    "value": "allowed",
+    "basis": "CC0（パブリックドメイン）だから、と私が読んだ。サポートのページに「再配布」を名指しした字は無い。※頼まれた三択に無い値"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "名指しの字は無い（CC0）"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "credit": {
+    "value": "none",
+    "basis": "quotes:credit（要らない。応援するなら \"Kenney\" と書く）"
+  },
+  "provider_notice": {
+    "value": "none",
+    "basis": "quotes:credit（表示は要らない）"
+  },
+  "credit_text": "Kenney（任意）",
+  "credit_template": "Assets by Kenney (CC0) / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "字は無い（CC0）"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "字は無い（CC0）"
+  },
+  "automated_access": {
+    "api": "unknown",
+    "basis": "自動で取ることについての字はサポートのページに無い"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:commercial（商用の作品でも自由に使える）"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（CC0）"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（CC0）"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（CC0）"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い（CC0）"
+    },
+    "redistribute_raw": {
+      "state": "not_mentioned",
+      "basis": "再配布を名指しした字は、読んだページに無い（CC0）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "commercial",
+      "summary": "素材のページの物は全部パブリックドメイン（CC0）。商用でも自由に使える。",
+      "text": "all game assets on the asset pages are public domain licensed (CC0)",
+      "url": "https://kenney.nl/support",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "クレジットは要らない。ページの上のロゴを単独で使うのは控える。",
+      "text": "Attribution is not required.",
+      "url": "https://kenney.nl/support",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "redistribution（名指しの字なし）",
+    "embedding_in_app",
+    "youtube_monetize_ok",
+    "content_id_risk",
+    "ai_training_ok",
+    "ai_edit_ok",
+    "automated_access"
+  ],
+  "notes": [
+    "素材の中の license ファイルは開いていない（ダウンロードしない約束）。"
+  ]
+}

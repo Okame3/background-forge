@@ -1,0 +1,140 @@
+{
+  "id": "lottiefiles",
+  "name": "LottieFiles（無料の公開アニメーション）",
+  "applies_to": [
+    "lottiefiles"
+  ],
+  "terms_urls": [
+    "https://lottiefiles.com/page/license",
+    "https://lottiefiles.com/page/terms-and-conditions"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "standard_license",
+    "basis": "quotes:store（Lottie Simple License＝無料の公開ファイルに付く、広く許す型の許諾文）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:store"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "basis": "quotes:store（無料の公開ファイルに同じライセンス。有料の素材は別＝この札の外）"
+  },
+  "redistribution": {
+    "value": "allowed",
+    "basis": "quotes:store（同じ条件を付けて出す事が条件。集めて似た／競合するサービスを作る権利は含まない）。※クレジットは条件でないので、頼まれた三択に無い値"
+  },
+  "embedding_in_app": {
+    "value": "allowed",
+    "basis": "quotes:store（表示・公開・配布には同じ条件を付ける）"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:store"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "字は無い（音の無い素材）"
+  },
+  "credit": {
+    "value": "optional",
+    "basis": "quotes:credit"
+  },
+  "credit_text": "作った人の名前（付けるなら、使う人に見える所に）。決まった型の字は無い",
+  "credit_template": "{title} by {author} / LottieFiles / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "改変可（派生物は同じ条件で出す）。AI を名指しした字は無い"
+  },
+  "automated_access": {
+    "api": "unknown",
+    "scraping": "forbidden（サイトへのロボット・自動の手段でのアクセス）",
+    "basis": "quotes:automated_access"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（落とす・複製・公開・表示を許す字）"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（改変を許す字）"
+    },
+    "transform": {
+      "state": "explicit_allow",
+      "basis": "quotes:store（改変を許す字。派生物は同じ条件で出す）"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "学習についての字は無い"
+    },
+    "redistribute_raw": {
+      "state": "explicit_allow",
+      "basis": "quotes:store・quotes:redistribution（同じ条件を付ければ配れる。集めて似た・競合するサービスを作るのは含まない）"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "無料の公開ファイルは、落とす・写す・変える・公開する・配る事を、商用も含めて許す。配る時は同じ条件を付ける。",
+      "text": "to download, reproduce, modify, publish, distribute, publicly display, and publicly digitally perform such Files, including for commercial purposes",
+      "url": "https://lottiefiles.com/page/license",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "集めて、似た・競合するサービスを作る権利は入っていない。",
+      "text": "does not include the right to collect or compile Files from LottieFiles to replicate or develop a similar or competing service",
+      "url": "https://lottiefiles.com/page/license",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "作者の表示は無くてもよいが、強く勧められている。",
+      "text": "attribution is strongly encouraged",
+      "url": "https://lottiefiles.com/page/license",
+      "how": "direct"
+    },
+    {
+      "field": "automated_access",
+      "summary": "ロボットなど自動の手段でサイトにアクセスする事は禁止（「してはならない事」の一項）。",
+      "text": "Use any robot, spider, or other automatic device, process, or means to access the Website for any purpose",
+      "url": "https://lottiefiles.com/page/terms-and-conditions",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "youtube_monetize_ok",
+    "content_id_risk",
+    "ai_training_ok",
+    "ai_edit_ok",
+    "automated_access.api（開発者向けの API の決まりは読んでいない）",
+    "有料（Premium）の素材の決まり"
+  ],
+  "notes": [
+    "automated_access の字は、規約の「してはならない事」の列の一項。",
+    "この札は Lottie Simple License の付く無料の公開ファイルだけ。"
+  ]
+}

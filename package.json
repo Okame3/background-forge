@@ -1,0 +1,28 @@
+{
+  "name": "background-forge",
+  "version": "0.10.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "description": "BackgroundForge — AI が使うための素材の道具。素材（背景画像・動画・音・UI 部品）を、使ってよいかの札（出典・ライセンス・提供元の決まり）と一緒に探して渡す。",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Okame3/background-forge.git"
+  },
+  "bin": {
+    "bgf": "cli.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "search": "node cli.js search",
+    "adopt": "node cli.js adopt",
+    "test": "node --test tests/policies.test.mjs tests/credits.test.mjs tests/ingest-gate.test.mjs tests/export-gate.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "sharp": "^0.33.5"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^11.3.0"
+  }
+}

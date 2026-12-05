@@ -1,0 +1,102 @@
+{
+  "id": "generated",
+  "name": "この道具で生成した素材",
+  "applies_to": [
+    "generated"
+  ],
+  "terms_urls": [],
+  "checked_on": "self",
+  "license_style": {
+    "value": "standard_license",
+    "basis": "この道具が手元で作る SVG。出典は自作で、CC0 として台帳に載せる"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "この道具が手元で作る物（外へ取りに行かない）"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "license": "CC0",
+    "basis": "この道具が作る物。出どころは自分"
+  },
+  "redistribution": {
+    "value": "allowed",
+    "basis": "自作・CC0"
+  },
+  "embedding_in_app": {
+    "value": "allowed",
+    "basis": "自作・CC0"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "自作・CC0"
+  },
+  "youtube_monetize_ok": {
+    "value": true,
+    "basis": "自作・CC0"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "自作・CC0"
+  },
+  "credit": {
+    "value": "none",
+    "basis": "自作・CC0"
+  },
+  "provider_notice": {
+    "value": "none",
+    "basis": "この道具が作る物"
+  },
+  "credit_text": "",
+  "credit_template": "Generated with BackgroundForge (CC0)",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": true,
+    "basis": "自作・CC0"
+  },
+  "ai_edit_ok": {
+    "value": true,
+    "basis": "自作・CC0"
+  },
+  "automated_access": {
+    "api": false,
+    "basis": "この口は外へ取りに行かない"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "自作・CC0"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "自作・CC0"
+    },
+    "combine": {
+      "state": "explicit_allow",
+      "basis": "自作・CC0"
+    },
+    "edit_basic": {
+      "state": "explicit_allow",
+      "basis": "自作・CC0"
+    },
+    "transform": {
+      "state": "explicit_allow",
+      "basis": "自作・CC0"
+    },
+    "ai_training": {
+      "state": "explicit_allow",
+      "basis": "自作・CC0"
+    },
+    "redistribute_raw": {
+      "state": "explicit_allow",
+      "basis": "自作・CC0"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [],
+  "unverified": [],
+  "notes": []
+}

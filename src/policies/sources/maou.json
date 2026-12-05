@@ -1,0 +1,205 @@
+{
+  "id": "maou",
+  "name": "魔王魂",
+  "applies_to": [
+    "maou"
+  ],
+  "terms_urls": [
+    "https://maou.audio/rule/"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "enumerated_prohibitions",
+    "basis": "quotes:commercial（規約が、禁止を三つだけ並べる書き方をしている）"
+  },
+  "store": {
+    "value": "allowed",
+    "basis": "quotes:commercial（落として使う。保存を名指しした字は無い）"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "basis": "quotes:commercial（サイトの曲に同じ規約。作者は一人）"
+  },
+  "redistribution": {
+    "value": "forbidden",
+    "basis": "quotes:redistribution"
+  },
+  "embedding_in_app": {
+    "value": "allowed",
+    "basis": "quotes:redistribution（「動画・ゲームに組み込むのはもちろんOK！」。素材を選んで渡す道具が「素材として再配布」に当たるかは字からは決まらない）"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": true,
+    "basis": "quotes:youtube"
+  },
+  "content_id_risk": {
+    "value": "possible",
+    "basis": "quotes:youtube（誤検知された場合は魔王魂の側で対応、と書いてある＝起きうる）"
+  },
+  "credit": {
+    "value": "optional",
+    "basis": "quotes:credit（必須ではない。この道具は、既定でクレジットの一行「音楽：魔王魂」を付ける）"
+  },
+  "provider_notice": {
+    "value": "none",
+    "basis": "API は無い。提供元としての表示の求めは、規約のページに無い（クレジットは任意＝credit）"
+  },
+  "credit_text": "音楽：魔王魂",
+  "credit_template": "音楽：魔王魂",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": false,
+    "basis": "quotes:ai"
+  },
+  "ai_edit_ok": {
+    "value": false,
+    "basis": "quotes:ai（AI でのアレンジは禁止。決まった処理のプログラムで切る・音量を変える事が「AI でのアレンジ」に当たるかは、字からは決まらない）"
+  },
+  "automated_access": {
+    "api": false,
+    "manual_download": "allowed",
+    "agent_use": "not_stated",
+    "agent_basis": "人が落として使える事は書いてある。自動でまとめて取る事・エージェントがページを操作して取る事を許す字は無い（ページの上の、落とせる数の表示は、自動で取る許しの根拠にはならない）",
+    "basis": "この道具は、この元へ取りに行かない（検索の口は無い。人が落とした曲を、手で登録する）"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "quotes:platform（どのプラットフォームでも）"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:redistribution・quotes:youtube（動画・ゲームに組み込む／収益化したチャンネルで使う、を許す字）"
+    },
+    "combine": {
+      "state": "explicit_allow",
+      "basis": "quotes:redistribution（動画・ゲームに組み込む＝ほかの素材と合わせて使う事を許す字）"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "切る・音量・フェードを名指しした字は無い。quotes:ai は「AI でのアレンジ」を禁じ、「人の手でのアレンジ」を許している＝加工の方法で分かれる",
+      "caution": "この元は、加工の方法で答えが分かれます（method を渡してください）。",
+      "by_method": {
+        "human": {
+          "state": "explicit_allow",
+          "basis": "quotes:ai（人の手でのアレンジを許す字。切る・音量・フェードは、アレンジより軽い加工）"
+        },
+        "program": {
+          "state": "not_mentioned",
+          "basis": "quotes:ai（決まった処理のプログラムで切る・音量を変える事が「AI でのアレンジ」に当たるかは、字からは決まらない。AI エージェントがその処理を呼ぶ場合も同じ）",
+          "caution": "アレンジとの境目に近い使い方です。テンポや調を変える・作り変える所までは進まないでください。境目は、人が確かめます。"
+        },
+        "generative_ai": {
+          "state": "explicit_forbid",
+          "basis": "quotes:ai（AI でのアレンジは禁止）",
+          "reason": "提供元の決まりは、AI でのアレンジを禁じています。生成 AI で曲に手を入れる事は、切る・音量だけでも、しません。"
+        }
+      }
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "quotes:ai（AI でのアレンジは禁止・人の手でのアレンジは可＝加工の方法で分かれる）",
+      "caution": "この元は、加工の方法で答えが分かれます（method を渡してください）。",
+      "by_method": {
+        "human": {
+          "state": "explicit_allow",
+          "basis": "quotes:ai（人の手でのアレンジを許す字）"
+        },
+        "program": {
+          "state": "not_mentioned",
+          "basis": "quotes:ai（決まった処理のプログラムでテンポや調を変える事が「AI でのアレンジ」に当たるかは、字からは決まらない）",
+          "caution": "AI エージェントが呼ぶ、決まった処理のプログラムでの作り変えは、「AI でのアレンジ」との境目です。人が確かめるまで進めません。"
+        },
+        "generative_ai": {
+          "state": "explicit_forbid",
+          "basis": "quotes:ai（AI でのアレンジは禁止）",
+          "reason": "提供元の決まりは、AI でのアレンジを禁じています。生成 AI で曲を編曲・再構成する事は、しません。"
+        }
+      }
+    },
+    "ai_training": {
+      "state": "explicit_forbid",
+      "basis": "quotes:ai（AI の学習に使うのは禁止）"
+    },
+    "redistribute_raw": {
+      "state": "explicit_forbid",
+      "basis": "quotes:redistribution（素材として再配布・音源だけで売るのは禁止）"
+    }
+  },
+  "other_prohibitions": [
+    {
+      "id": "false_authorship",
+      "summary": "曲を自作と偽って登録・販売・申請する事、著作権の管理団体へ登録する事は、用途に関係なく禁止。",
+      "basis": "quotes:false_authorship"
+    }
+  ],
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "commercial",
+      "summary": "商用・非商用を問わず無料。規約は「駄目な事を三つだけ」並べる書き方。",
+      "text": "ざっくり「ぜんぶOK、ダメなのは3つだけ」",
+      "url": "https://maou.audio/rule/",
+      "how": "direct"
+    },
+    {
+      "field": "redistribution",
+      "summary": "曲を素材として配り直す・音源だけで売るのは不可。動画・ゲームに組み込むのは可。",
+      "text": "曲そのものを素材として再配布したり、音源単体で販売するのはダメ。動画・ゲームに組み込むのはもちろんOK！",
+      "url": "https://maou.audio/rule/",
+      "how": "direct"
+    },
+    {
+      "field": "youtube",
+      "summary": "収益化したチャンネルで使ってよい。Content ID の誤検知は提供元が対応する。",
+      "text": "収益化済みチャンネルでガンガン使ってください。",
+      "url": "https://maou.audio/rule/",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "クレジットは必須ではない（入れてもらえると嬉しい、という書き方）。",
+      "text": "必須ではありません。",
+      "url": "https://maou.audio/rule/",
+      "how": "direct"
+    },
+    {
+      "field": "ai",
+      "summary": "AI でのアレンジと、AI の学習への利用は禁止。人の手でのアレンジは可。",
+      "text": "魔王魂の曲をAIでアレンジしたり、AIの学習に使ったりするのは一切ダメ。人の手でのアレンジはもちろんOK！",
+      "url": "https://maou.audio/rule/",
+      "how": "direct"
+    },
+    {
+      "field": "false_authorship",
+      "summary": "曲を自作と偽って登録・販売・申請する事、著作権の管理団体への登録は禁止。",
+      "text": "魔王魂の曲を自作と偽って登録・販売・申請するのはダメ。",
+      "url": "https://maou.audio/rule/",
+      "how": "direct"
+    },
+    {
+      "field": "platform",
+      "summary": "どの配信・動画の場でも使える。",
+      "text": "どのプラットフォームでも。",
+      "url": "https://maou.audio/rule/",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "automated_access（自動で取る事の可否。名指しの字なし）",
+    "store（名指しの字なし）",
+    "「音楽素材利用規約」という別のページ（rule のページから名前だけ見えた。開いていない）",
+    "規約の版（公開前の審査で、2026-11 に規約が変わり、同じ URL から古い版とみられる記述＝著作表示を求める字も取れた、という指摘があった。この札は 2026-12-05 に読めた本文＝クレジット任意、による。変更の日付と古い版は、自分では確かめていない）",
+    "決まった処理のプログラムでの加工（切る・音量）が「AI でのアレンジ」に当たるか"
+  ],
+  "notes": [
+    "クレジットは任意だが、版が混じって読める恐れがあるので、この道具は既定でクレジットの一行を付ける。"
+  ]
+}

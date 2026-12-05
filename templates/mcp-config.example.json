@@ -1,0 +1,9 @@
+{
+  "//": "MCP クライアントの設定に足す例。args は、設定ファイルから見たこの倉庫の mcp.js への道に直す（相対の道でも、自分の環境の絶対の道でもよい）。",
+  "mcpServers": {
+    "backgroundforge": {
+      "command": "node",
+      "args": ["./background-forge/mcp.js"]
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "id": "unsplash",
+  "name": "Unsplash",
+  "applies_to": [
+    "unsplash"
+  ],
+  "terms_urls": [
+    "https://unsplash.com/license",
+    "https://unsplash.com/api-terms",
+    "https://help.unsplash.com/en/articles/2511245-unsplash-api-guidelines",
+    "https://help.unsplash.com/en/articles/2511271-guideline-hotlinking-images"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "api_terms",
+    "basis": "quotes:store（API 経由の使い方は API の指針が縛る：返ってきた URL を直に使う）"
+  },
+  "store": {
+    "value": "link_only",
+    "basis": "quotes:store（API 経由は、返ってきた URL を直に使う＝ホットリンクが義務。加工して別の絵にした物は自分で持ってよい）"
+  },
+  "asset_license": {
+    "value": "uniform",
+    "basis": "quotes:commercial（写真に同じ Unsplash License）"
+  },
+  "redistribution": {
+    "value": "restricted",
+    "basis": "quotes:redistribution（変えていない写真を売る事・集めて似た／競合するサービスを作る事が禁止。作品に組み込んで公開する事は、ライセンスが許す範囲＝quotes:commercial。API 経由の写真は、ファイルを持たずに URL を直に使う＝quotes:store）"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "quotes:embedding_in_app（Unsplash の中心の体験を写す物＝非公式クライアント・壁紙アプリは禁止。素材の道具については名指しなし）"
+  },
+  "commercial": {
+    "value": true,
+    "basis": "quotes:commercial"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "credit": {
+    "value": "required",
+    "basis": "quotes:credit（ライセンスだけなら任意＝quotes:credit_license。API 経由で表示する時は必須）"
+  },
+  "provider_notice": {
+    "value": "required",
+    "text": "Photo by <撮影者> on Unsplash（撮影者と Unsplash の両方にリンク・utm のパラメータ付き）",
+    "basis": "quotes:credit（API で写真を表示する時の表示。ライセンスだけなら任意＝quotes:credit_license）"
+  },
+  "credit_text": "Photo by <名前> on Unsplash（名前とUnsplash にリンク・utm_source=<アプリ名>&utm_medium=referral を付ける）",
+  "credit_template": "Photo by {author} ({author_url}) on Unsplash (https://unsplash.com/?{params})",
+  "credit_link_params": "utm_source={app}&utm_medium=referral",
+  "ai_training_ok": {
+    "value": false,
+    "basis": "quotes:ai_training（API で取った物を機械学習・AI に使いたい時は、別の案内のページへ、と書いてある＝通常の API の経路は、学習用のデータを作る経路ではない。この道具では、許可しない扱い）"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "automated_access": {
+    "api": true,
+    "key_required": true,
+    "rate_limit": "unknown（割り当てを設ける場合がある、とだけ）",
+    "hotlink": "required（API 経由）",
+    "automated_use": "API は「自動でない」使い方のための物（指針）",
+    "download_event": "落とすのに当たる事が起きたら download_location に知らせる",
+    "basis": "quotes:automated_access, quotes:store",
+    "agent_use": "pending",
+    "agent_basis": "quotes:automated_access（API は「自動でない」体験のための物、と指針にある。AI エージェントが自動で検索して取る使い方がこれに合うかは、提供元に確かめていない）"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "場を限る字は無い"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:store・quotes:credit（API が返した URL を直に使い、撮影者と Unsplash を表示する）",
+      "caution": "API の利用条件を満たす場合に限ります：返った URL を直に使う（保存しない）・撮影者と Unsplash を表示してリンクする・使うと決めたら download_location に知らせる・自動でない使い方である事。"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "quotes:store（作り変えた別の絵は直リンクでなくてよい、の字はある。切る・色を合わせるだけの絵がそれに当たるかは字からは決まらない）"
+    },
+    "transform": {
+      "state": "explicit_allow",
+      "basis": "quotes:store・quotes:commercial（ライセンスは改変を許す。作り変えて別の絵になった物は、ホットリンクでなくてよい、と API の指針にある）",
+      "caution": "改変の許しは、素材のライセンス（Unsplash License）の話です。取得と保存は、API の決まりが別に縛ります。この道具は、作り変えるための元の写真を保存しません。"
+    },
+    "ai_training": {
+      "state": "explicit_forbid",
+      "basis": "quotes:ai_training（API で取った物を機械学習・AI に使いたい時は、別の案内のページへ、と書いてある）",
+      "reason": "提供元は、API で取った物を機械学習・AI に使う時は別の案内（データの提供の窓口）を見るように、と書いています。通常の API の経路は、学習用のデータを作る経路ではありません。この道具では、許可しない扱いです。"
+    },
+    "redistribute_raw": {
+      "state": "explicit_forbid",
+      "basis": "quotes:redistribution・quotes:store（API 経由の写真は、ファイルを持たずに URL を直に使う。変えていない写真を売る事・集めて似たサービスを作る事は禁止）",
+      "reason": "API 経由の写真は、ファイルとして持たずに、返った URL を直に使う決まりです。変えていない写真を売る事・集めて似た／競合するサービスを作る事も禁止です。",
+      "by_acquisition": {
+        "manual": {
+          "state": "not_mentioned",
+          "basis": "quotes:commercial・quotes:redistribution（人がサイトから落とした写真には Unsplash License が付く。配る事は許す範囲にあるが、変えずに売る事・集めて似たサービスを作る事は入っていない）",
+          "caution": "写真を作品に組み込んで公開する事と、写真を集めて素材として配る事は別です。素材集・素材の配布サービスにはしないでください。"
+        }
+      }
+    }
+  },
+  "other_prohibitions": [
+    {
+      "id": "competing_service",
+      "summary": "写真を集めて、似た・競合するサービスを作る事、提供元の中心の体験を写す物（非公式のクライアント・壁紙アプリなど）を作る事は、用途に関係なく禁止。",
+      "basis": "quotes:redistribution・quotes:embedding_in_app"
+    }
+  ],
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "store",
+      "summary": "API を使う物は全部、API が返した写真の URL を直に使う（ホットリンク）。検索結果だけでなく、どの使い方でも。",
+      "text": "All API uses must use the hotlinked image URLs returned by the API under the photo.urls properties.",
+      "url": "https://help.unsplash.com/en/articles/2511245-unsplash-api-guidelines",
+      "how": "direct"
+    },
+    {
+      "field": "store",
+      "summary": "作り変えて別の絵になった物は、元の写真そのものではないので、ホットリンクでなくてよい。",
+      "text": "If the image is remixed to create a derivative creative image, these results do not need to be hotlinked",
+      "url": "https://help.unsplash.com/en/articles/2511271-guideline-hotlinking-images",
+      "how": "direct"
+    },
+    {
+      "field": "store",
+      "summary": "API の規約（日本語版）も、API が返した URL を直に使うか埋め込む事を求めている。",
+      "text": "APIが開発者アプリに返す関連画像のURLを直接使用するか埋め込む（一般的に「ホットリンク」といいます）必要があります",
+      "url": "https://unsplash.com/ja/api利用規約",
+      "how": "browser"
+    },
+    {
+      "field": "credit",
+      "summary": "写真を表示する時は、Unsplash と撮影者を表示し、撮影者のプロフィールへリンクする。リンクには utm のパラメータを付ける。",
+      "text": "your application must attribute Unsplash, the Unsplash photographer, and contain a link back to their Unsplash profile",
+      "url": "https://help.unsplash.com/en/articles/2511245-unsplash-api-guidelines",
+      "how": "direct"
+    },
+    {
+      "field": "credit_license",
+      "summary": "ライセンスだけなら、クレジットは必須ではない（あると喜ばれる）。",
+      "text": "クレジット表示は必須ではありませんが、行っていただけると幸いです。",
+      "url": "https://unsplash.com/ja/ライセンス",
+      "how": "browser"
+    },
+    {
+      "field": "commercial",
+      "summary": "写真を、無料で、商用も含めて、落とす・写す・変える・配る・使う事を許す（取り消せない・全世界）。集めて似た・競合するサービスを作る権利は入っていない。",
+      "text": "商業使用目的の場合を含めて、Unsplashから無料で画像をダウンロード、複製、修正、配信、上演、および使用できる",
+      "url": "https://unsplash.com/ja/ライセンス",
+      "how": "browser"
+    },
+    {
+      "field": "redistribution",
+      "summary": "集めて、似た・競合するサービスを作る権利は入っていない。",
+      "text": "This license does not include the right to compile images from Unsplash to replicate a similar or competing service.",
+      "url": "https://unsplash.com/license",
+      "how": "webfetch_fragment"
+    },
+    {
+      "field": "redistribution",
+      "summary": "API を使って、変えていない写真を売る事は不可（印刷物・商品も）。",
+      "text": "You cannot use the API to sell unaltered Unsplash photos directly or indirectly",
+      "url": "https://help.unsplash.com/en/articles/2511245-unsplash-api-guidelines",
+      "how": "direct"
+    },
+    {
+      "field": "embedding_in_app",
+      "summary": "提供元の中心の体験を写す物（非公式のクライアント・壁紙アプリなど）は作れない。",
+      "text": "You cannot replicate the core user experience of Unsplash",
+      "url": "https://help.unsplash.com/en/articles/2511245-unsplash-api-guidelines",
+      "how": "direct"
+    },
+    {
+      "field": "automated_access",
+      "summary": "API は、自動でない・質の高い・本物の体験のための物。",
+      "text": "The API is to be used for non-automated, high-quality, and authentic experiences.",
+      "url": "https://help.unsplash.com/en/articles/2511245-unsplash-api-guidelines",
+      "how": "direct"
+    },
+    {
+      "field": "automated_access",
+      "summary": "API の利用には割り当てが設けられる事がある。自動の利用や割り当ての制限を、超えよう・回避しようとしてはならない。",
+      "text": "自動使用または分量割り当ての制限を超えようとするか、回避しようとしてはなりません",
+      "url": "https://unsplash.com/ja/api利用規約",
+      "how": "browser"
+    },
+    {
+      "field": "ai_training",
+      "summary": "API で取った物を、機械学習・AI・人の識別の技術に使いたい時は、別の案内のページを見るように、と書いてある。",
+      "text": "APIから取得した本コンテンツの使用を希望する場合は、https://unsplash.com/dataで詳細をご確認ください",
+      "url": "https://unsplash.com/ja/api利用規約",
+      "how": "browser"
+    }
+  ],
+  "unverified": [
+    "AI エージェントからの自動の取得が、API の指針（自動でない体験）に合うか＝提供元に確かめていない（保留。この道具は、エージェントからの検索と取り込みを止めている）",
+    "youtube_monetize_ok",
+    "content_id_risk",
+    "ai_edit_ok",
+    "embedding_in_app",
+    "automated_access.rate_limit（数）",
+    "license と api-terms の英語の全文（素の取得は 401。内蔵ブラウザは日本語版へ回された）",
+    "学習用のデータの窓口（別の案内のページ）の中身"
+  ],
+  "notes": [
+    "license と api-terms は、内蔵ブラウザが日本語版（/ja/…）へ回したので、日本語版の字のまま引いた。英語版の字は WebFetch の断片（how=webfetch_fragment）だけ。",
+    "日本語版の「編集して…再現」は、英語の compile（集めて）に当たる所。英語の断片と意味がずれて見えるので、判断は英語の方で。",
+    "日本語版の字に誤字がある（「これにｙろい」など）が、引いた文には入っていない。"
+  ]
+}

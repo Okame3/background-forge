@@ -1,0 +1,154 @@
+{
+  "id": "youtube_audio_library",
+  "name": "YouTube オーディオライブラリ",
+  "applies_to": [
+    "youtube_audio_library"
+  ],
+  "terms_urls": [
+    "https://support.google.com/youtube/answer/3376882?hl=en"
+  ],
+  "checked_on": "2026-12-05",
+  "license_style": {
+    "value": "unclear",
+    "basis": "落とす時に出るライセンスの窓の字を読めていない（ログインが要る）"
+  },
+  "store": {
+    "value": "unknown",
+    "basis": "落とす時にライセンスの確かめの窓が出る、と書いてある（quotes:store）。その窓の字は、ログインが要るので読んでいない"
+  },
+  "asset_license": {
+    "value": "per_asset",
+    "basis": "quotes:credit（CC ライセンスの曲と、そうでない曲がある）"
+  },
+  "redistribution": {
+    "value": "unknown",
+    "basis": "字はヘルプのページに無い"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "字はヘルプのページに無い"
+  },
+  "commercial": {
+    "value": "unknown",
+    "basis": "商用を名指しした字は無い"
+  },
+  "youtube_monetize_ok": {
+    "value": true,
+    "basis": "quotes:youtube（YouTube パートナープログラムの中なら）"
+  },
+  "content_id_risk": {
+    "value": "low",
+    "basis": "quotes:content_id"
+  },
+  "credit": {
+    "value": "required",
+    "basis": "quotes:credit（Creative Commons の曲だけ。標準のライセンスの曲は要らない）"
+  },
+  "credit_text": "ライブラリの中で作られる帰属の字を、動画の説明に貼る（型の字はヘルプに無い）",
+  "credit_template": "{title} / {author} / YouTube Audio Library",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "字は無い"
+  },
+  "automated_access": {
+    "api": "unknown",
+    "basis": "「YouTube Studio の中だけにある」の字（quotes:platform）。API の有無の字は無い"
+  },
+  "platform_scope": {
+    "value": "unknown",
+    "basis": "quotes:platform（ライブラリは YouTube Studio の中だけにある、YouTube の外の事は案内できない、の字。YouTube の外で使ってよい／いけないを言い切る字は、このページに無い）"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "explicit_allow",
+      "basis": "quotes:youtube・quotes:content_id（YouTube の動画で使える。パートナープログラムの中なら収益化もできる）。YouTube の外で使えるかの字は読めていない"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は無い"
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "学習についての字は無い"
+    },
+    "redistribute_raw": {
+      "state": "not_mentioned",
+      "basis": "名指しの字は、読んだページに無い"
+    }
+  },
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "content_id",
+      "summary": "オーディオライブラリから落とした音楽・効果音は、Content ID で申し立てられない。",
+      "text": "won't be claimed by a rights holder through the Content ID system",
+      "url": "https://support.google.com/youtube/answer/3376882?hl=en",
+      "how": "direct"
+    },
+    {
+      "field": "youtube",
+      "summary": "パートナープログラムに入っていれば、ライブラリの音を使った動画を収益化できる。",
+      "text": "you can monetize videos with music and sound effects from the Audio Library",
+      "url": "https://support.google.com/youtube/answer/3376882?hl=en",
+      "how": "direct"
+    },
+    {
+      "field": "credit",
+      "summary": "CC ライセンスの曲を使う時は、動画の説明に作者をクレジットする。",
+      "text": "If you’re using a track with a Creative Commons license, you must credit the artist in your video’s description.",
+      "url": "https://support.google.com/youtube/answer/3376882?hl=en",
+      "how": "direct"
+    },
+    {
+      "field": "platform",
+      "summary": "ライブラリは YouTube Studio の中だけにある。",
+      "text": "The Audio Library is found exclusively in YouTube Studio.",
+      "url": "https://support.google.com/youtube/answer/3376882?hl=en",
+      "how": "direct"
+    },
+    {
+      "field": "platform",
+      "summary": "YouTube は、プラットフォームの外で起きる音楽の問題については案内できない、と言っている。",
+      "text": "YouTube can’t give legal guidance, including guidance on issues with music that can occur off the platform.",
+      "url": "https://support.google.com/youtube/answer/3376882?hl=en",
+      "how": "direct"
+    },
+    {
+      "field": "store",
+      "summary": "落とす時に、ライセンスの確認の窓が出る（その窓の字は読めていない）。",
+      "text": "review the optimized download licensing confirmation prompt",
+      "url": "https://support.google.com/youtube/answer/3376882?hl=en",
+      "how": "direct"
+    }
+  ],
+  "unverified": [
+    "store",
+    "redistribution",
+    "embedding_in_app",
+    "commercial",
+    "ai_training_ok",
+    "ai_edit_ok",
+    "automated_access",
+    "platform_scope（YouTube の外で使えるかの字）",
+    "落とす時に出るライセンスの窓の字（ログインが要る）"
+  ],
+  "notes": [
+    "今日の調べの紙が書いていた「YouTube だけ」は、このヘルプの字からは言い切れなかった。元の字は落とす時の窓の方にあるはず（未確認）。"
+  ]
+}

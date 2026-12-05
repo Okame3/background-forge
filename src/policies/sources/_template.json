@@ -1,0 +1,123 @@
+{
+  "id": "your_source_id",
+  "name": "（例）自分の素材の棚",
+  "applies_to": [
+    "your_source_id"
+  ],
+  "terms_urls": [],
+  "checked_on": "unknown",
+  "license_style": {
+    "value": "unclear",
+    "basis": "enumerated_prohibitions / standard_license / api_terms / unclear のどれかと、その根拠を書く"
+  },
+  "store": {
+    "value": "unknown",
+    "basis": "保存してよいかを、契約や社内の決まりで確かめて書く"
+  },
+  "asset_license": {
+    "value": "per_asset",
+    "license": "",
+    "verify_at_source": true,
+    "basis": "uniform（全部の素材に同じ決まり）か per_asset（素材ごとに違う）か。uniform で一般のライセンスなら license にその名前（CC0・MIT など）を書く"
+  },
+  "redistribution": {
+    "value": "unknown",
+    "basis": "使い方ごとに、決まりの字を読んで書く"
+  },
+  "embedding_in_app": {
+    "value": "unknown",
+    "basis": "使い方ごとに、決まりの字を読んで書く"
+  },
+  "commercial": {
+    "value": "unknown",
+    "basis": "使い方ごとに、決まりの字を読んで書く"
+  },
+  "youtube_monetize_ok": {
+    "value": "unknown",
+    "basis": "使い方ごとに、決まりの字を読んで書く"
+  },
+  "content_id_risk": {
+    "value": "unknown",
+    "basis": "使い方ごとに、決まりの字を読んで書く"
+  },
+  "credit": {
+    "value": "unknown",
+    "basis": "使い方ごとに、決まりの字を読んで書く"
+  },
+  "provider_notice": {
+    "value": "unknown",
+    "text": "",
+    "basis": "提供元（API の利用）が求める表示。素材のライセンスが求める作者の表示（credit）とは別に書く"
+  },
+  "credit_text": "",
+  "credit_template": "\"{title}\" by {author} / {license} ({license_url}) / {source_url}",
+  "credit_link_params": "",
+  "ai_training_ok": {
+    "value": "unknown",
+    "basis": "使い方ごとに、決まりの字を読んで書く"
+  },
+  "ai_edit_ok": {
+    "value": "unknown",
+    "basis": "使い方ごとに、決まりの字を読んで書く"
+  },
+  "automated_access": {
+    "api": false,
+    "agent_use": "not_stated",
+    "agent_basis": "AI エージェントからの自動の取得について、決まりが何と言っているか（allowed / pending / forbidden / not_stated）",
+    "basis": "この口は外へ取りに行かない"
+  },
+  "platform_scope": {
+    "value": "none_stated",
+    "basis": "使い方ごとに、決まりの字を読んで書く"
+  },
+  "uses": {
+    "use_as_is": {
+      "state": "not_mentioned",
+      "basis": "使い方ごとに、決まりの字を読んで書く"
+    },
+    "combine": {
+      "state": "not_mentioned",
+      "basis": "使い方ごとに、決まりの字を読んで書く"
+    },
+    "edit_basic": {
+      "state": "not_mentioned",
+      "basis": "使い方ごとに、決まりの字を読んで書く"
+    },
+    "transform": {
+      "state": "not_mentioned",
+      "basis": "使い方ごとに、決まりの字を読んで書く",
+      "by_method": {
+        "human": {
+          "state": "not_mentioned",
+          "basis": "（任意）加工の方法で答えが分かれる時だけ書く。human / program / generative_ai"
+        }
+      }
+    },
+    "ai_training": {
+      "state": "not_mentioned",
+      "basis": "使い方ごとに、決まりの字を読んで書く"
+    },
+    "redistribute_raw": {
+      "state": "not_mentioned",
+      "basis": "使い方ごとに、決まりの字を読んで書く"
+    }
+  },
+  "other_prohibitions": [],
+  "api": {
+    "search_cache_hours": 0,
+    "note": ""
+  },
+  "quotes": [
+    {
+      "field": "example",
+      "summary": "（例）自分の言葉での要約を先に書く。判断の中心は要約。",
+      "text": "（例）判断の根拠になる短い句だけを引く（160 字まで）",
+      "url": "https://example.invalid/terms",
+      "how": "direct"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "このファイルは見本。名前が _ で始まる札は読み込まれない。写して名前と id を変えて使う。"
+  ]
+}
