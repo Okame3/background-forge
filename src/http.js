@@ -46,8 +46,9 @@ const MIME = {
 // 音/動画は <audio>/<video> のシーク要求に応えるため Range に対応する。
 function serveImage(res, rel, range = "") {
   const abs = path.resolve(ROOT, rel);
-  if (!abs.startsWith(path.resolve(ROOT))) { res.writeHead(403); return res.end("forbidden"); }
-  if (!fs.existsSync(abs)) { res.writeHead(404); return res.end("not found"); }
+  // 区切りまで見る（見ないと、名前の頭が同じ隣のフォルダも通ってしまう）
+  if (!abs.startsWith(path.resolve(ROOT) + path.sep)) { res.writeHead(403); return res.end("forbidden"); }
+  if (!fs.statSync(abs, { throwIfNoEntry: false })?.isFile()) { res.writeHead(404); return res.end("not found"); }
   const type = MIME[path.extname(abs).toLowerCase()] || "application/octet-stream";
   const size = fs.statSync(abs).size;
   const m = /^bytes=(\d*)-(\d*)$/.exec(range || "");
@@ -62,7 +63,8 @@ function serveImage(res, rel, range = "") {
       "Content-Type": type, "Content-Length": end - start + 1,
       "Content-Range": `bytes ${start}-${end}/${size}`, "Accept-Ranges": "bytes", "Cache-Control": "no-cache",
     });
-    return fs.createReadStream(abs, { start, end }).pipe(res);
+    // 読み始めてからの失敗は、受け手が居ないとサーバーごと落ちる
+    return fs.createReadStream(abs, { start, end }).on("error", () => res.destroy()).pipe(res);
   }
   const buf = fs.readFileSync(abs);
   res.writeHead(200, { "Content-Type": type, "Content-Length": buf.length, "Accept-Ranges": "bytes", "Cache-Control": "no-cache" });

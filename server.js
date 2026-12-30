@@ -22,8 +22,27 @@ const sendPage = (res, html) => {
   res.end(b);
 };
 
+// 開いているほかのサイトのページから、この画面の口（取り込み・書き出し・キーの保存）を叩かれないようにする。
+// ブラウザは、よそのページからの命令に必ず Origin（出どころ）を付ける。自分の画面の物でなければ、処理の前に断る。
+// Host も見るのは、よその名前をこの機械に向けて「同じ所」のふりをする手（DNS の付け替え）を断るため。
+// Origin の無い要求（curl・ほかのアプリ・AI）は、今までどおり通す。
+function fromHere(req) {
+  const host = String(req.headers.host || "").toLowerCase();
+  if (!/^(localhost|127\.0\.0\.1)(:\d+)?$/.test(host)) return false;
+  return req.headers.origin === undefined || req.headers.origin === `http://${host}`;
+}
+
 const server = http.createServer(async (req, res) => {
-  const u = new URL(req.url, "http://x");
+  if (!fromHere(req)) {
+    res.writeHead(403, { "Content-Type": "application/json; charset=utf-8" });
+    return res.end(JSON.stringify({ ok: false, error: "別の所からの要求は受けません" }));
+  }
+  // 「//」のような、住所として読めない形も届く。ここで投げると、受け手が居らずサーバーごと落ちる。
+  let u;
+  try { u = new URL(req.url, "http://x"); } catch {
+    res.writeHead(400, { "Content-Type": "application/json; charset=utf-8" });
+    return res.end(JSON.stringify({ ok: false, error: "住所の形が読めません" }));
+  }
   if (u.pathname === "/") return sendPage(res, MODERN_PAGE);
   const handled = await handleApi(req, res, u);
   if (handled) return;

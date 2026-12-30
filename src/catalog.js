@@ -1,7 +1,7 @@
 // catalog.js — ファイル真実の管理。assets.index.json / credits.md / .meta.json。
 // SQLite が無くても、ここだけで素材台帳が成立する（DBは検索補助）。
 import fs from "node:fs";
-import { FILES, ROOT } from "./paths.js";
+import { FILES, ROOT, okAssetId, metaPath } from "./paths.js";
 import path from "node:path";
 import { noticeBlock, noticeFor, usageHints } from "./attribution.js";
 import { creditText } from "./policies/index.js";
@@ -96,8 +96,9 @@ export function creditBlock(meta) {
   ].join("\n");
 }
 
+// 名に使えない字が在る物は「無い」と答える（更新・承認・書き出し・削除は、みなここを先に通る）。
 export function loadMeta(assetId) {
-  return readJson(path.join(FILES.meta, `${assetId}.meta.json`), null);
+  return okAssetId(assetId) ? readJson(metaPath(assetId), null) : null;
 }
 
 // 同一素材（source + source_asset_id）を既存台帳から探す。重複採用の検知に使う。

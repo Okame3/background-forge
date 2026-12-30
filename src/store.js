@@ -2,7 +2,7 @@
 // 真実は .meta.json。ここは meta を読み書きし、書いたら index/credits を再生成する。
 import fs from "node:fs";
 import path from "node:path";
-import { FILES, DIRS, ROOT, CATEGORIES, categoriesFor, assetPaths } from "./paths.js";
+import { FILES, DIRS, ROOT, CATEGORIES, categoriesFor, assetPaths, metaPath } from "./paths.js";
 import { allMeta, loadMeta, writeMeta, rebuildIndex, rebuildCredits, creditBlock } from "./catalog.js";
 import { normalizeKind, KINDS } from "./kinds.js";
 import { noticeFor } from "./attribution.js";
@@ -114,7 +114,7 @@ export function unapproveAsset(id) {
 }
 
 function persist(meta) {
-  writeMeta(path.join(FILES.meta, `${meta.asset_id}.meta.json`), meta);
+  writeMeta(metaPath(meta.asset_id), meta);
   db.upsertAsset(meta);
   rebuildIndex();
   rebuildCredits();
@@ -145,7 +145,14 @@ export function exportAsset(id, opts = {}) {
   // target_dir が絶対パスならそこへ。相対なら exports/<project>/<target_dir> 配下へ。
   let destDir;
   if (opts.target_dir && path.isAbsolute(opts.target_dir)) destDir = opts.target_dir;
-  else destDir = path.join(DIRS.exports, project, opts.target_dir || DEFAULT_DIR[kind]);
+  else {
+    destDir = path.join(DIRS.exports, project, opts.target_dir || DEFAULT_DIR[kind]);
+    // 相対の道は exports/ の中だけ。「..」で外へ出る時は、書く前に止める（企画の名の方に入っていても同じ）。
+    const rel = path.relative(DIRS.exports, destDir);
+    if (rel === ".." || rel.startsWith(".." + path.sep) || path.isAbsolute(rel)) {
+      throw new Error("相対の書き出し先で exports/ の外へは書き出せません（外へ出す時は絶対パスで指定してください）: " + [project, opts.target_dir].filter(Boolean).join(" / "));
+    }
+  }
   fs.mkdirSync(destDir, { recursive: true });
 
   const src = path.join(ROOT, meta.ready_path);
@@ -176,7 +183,7 @@ export function exportAsset(id, opts = {}) {
   if (gate.confirmation) {
     meta.confirmations = [...(meta.confirmations || []), { step: "export", destination: gate.destination, items: gate.confirmed_items, ...gate.confirmation, via: String(opts.via || ""), at: rec.exported_at }];
     meta.updated_at = rec.exported_at;
-    writeMeta(path.join(FILES.meta, `${meta.asset_id}.meta.json`), meta);
+    writeMeta(metaPath(meta.asset_id), meta);
     db.upsertAsset(meta);
   }
   appendExportLog(rec);
@@ -231,7 +238,7 @@ export function deleteAsset(id) {
     if (!rel) continue;
     try { fs.unlinkSync(path.join(ROOT, rel)); } catch {}
   }
-  try { fs.unlinkSync(path.join(FILES.meta, `${id}.meta.json`)); } catch {}
+  try { fs.unlinkSync(metaPath(id)); } catch {}
   rebuildIndex();
   rebuildCredits();
   return { ok: true, deleted: id };

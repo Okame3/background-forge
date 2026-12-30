@@ -1,6 +1,6 @@
 {
   "name": "background-forge",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "type": "module",
   "private": true,
   "license": "MIT",
@@ -16,7 +16,7 @@
     "start": "node server.js",
     "search": "node cli.js search",
     "adopt": "node cli.js adopt",
-    "test": "node --test tests/policies.test.mjs tests/credits.test.mjs tests/ingest-gate.test.mjs tests/export-gate.test.mjs"
+    "test": "node --test tests/policies.test.mjs tests/credits.test.mjs tests/ingest-gate.test.mjs tests/export-gate.test.mjs tests/mamori.test.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",

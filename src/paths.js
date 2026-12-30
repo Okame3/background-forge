@@ -130,17 +130,25 @@ export function ensureTree() {
   return ROOT;
 }
 
+// 素材の名（asset_id）は、そのままファイルの名になる。「../」のような、フォルダを渡る字が入った名は使わない
+// （入れると、台帳や倉庫の外の紙を、読む・消す・書き換える事ができてしまう）。
+export const okAssetId = (id) => typeof id === "string" && id !== "" && !/[\\/:*?"<>|\x00-\x1f]/.test(id);
+export function metaPath(assetId) {
+  if (!okAssetId(assetId)) throw new Error("素材の名に使えない字が入っています: " + assetId);
+  return path.join(FILES.meta, `${assetId}.meta.json`);
+}
+
 // asset_id からの各パス。category は "outdoor/residential_street" 形式。
 // kind 省略時は image（＝既存の呼び出しはそのままの挙動）。rawExt 省略時は ext と同じ。
 export function assetPaths(assetId, category, ext = "jpg", kind = DEFAULT_KIND, rawExt = ext) {
+  const meta = metaPath(assetId); // 名に使えない字が在れば、ここで止まる（何も書く前）
   const base = readyBase(kind);
   const ready = path.join(base, category, `${assetId}.${ext}`);
   const thumb = path.join(base, category, `${assetId}.thumb.jpg`);
   const raw = path.join(DIRS.raw, `${assetId}.${rawExt}`);
   const rel = (p) => path.relative(ROOT, p).replaceAll("\\", "/");
   return {
-    raw, ready, thumb,
-    meta: path.join(FILES.meta, `${assetId}.meta.json`),
+    raw, ready, thumb, meta,
     readyRel: rel(ready),
     thumbRel: rel(thumb),
     rawRel: rel(raw),
